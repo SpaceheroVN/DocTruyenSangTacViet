@@ -7,71 +7,98 @@
   <title>Cài đặt & Thông tin - Đọc Truyện Cho Sáng Tác Việt</title>
   <link rel="icon" href="icons/icon128.png" type="image/png">
   <script src="../../mau.js"></script>
+  <script src="cau_noi_mau.js"></script>
+  <script src="caidat/chu_de_giao_dien.js"></script>
+  <script src="bangdieukhien/ap_dung_theme_som.js"></script>
   <script type="module" src="trang_tien_ich.js"></script>
   <style>
     :root,
-    html[data-theme="dark"] {
-      --bg: #0f0e17;
-      --surface: #1a1929;
-      --surface2: #222136;
-      --border: #2e2c45;
-      --accent: #e8a045;
-      --accent2: #c45c8a;
-      --text: #e8e6f0;
-      --text-muted: #7a7896;
-      --success: #4caf86;
-      --danger: #e05c6e;
-      --warning: #f0c040;
-      --hover-bg: rgba(255, 255, 255, 0.08);
-      --hover-border: rgba(255, 255, 255, 0.18);
-      --hover-filter: brightness(1.15);
-      --fs-base: 13px;
-      --fs-sub: 11px;
+    html[data-chu-de="dark"] {
+      --nen: #1c1c1e;
+      --be-mat: #25262a;
+      --be-mat-phu: #2f3136;
+      --vien: rgba(255, 255, 255, 0.09);
+      --mau-nhan-chinh: #3b82f6;
+      --mau-nhan-gradient: linear-gradient(135deg, #4b8df8 0%, #2563eb 100%);
+      --mau-nhan-gradient-hover: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+      --mau-nhan-chu: #6ea8fe;
+      --mau-nhan-vien: rgba(96, 165, 250, 0.35);
+      --mau-nhan-nen-nhe: rgba(59, 130, 246, 0.14);
+      --mau-nhan-bong: rgba(59, 130, 246, 0.22);
+      --nhan-mau: var(--mau-nhan-chu);
+      --mau-nhan-phu: #60a5fa;
+      --van-ban: #e8eaed;
+      --van-ban-da-tat-tieng: #9499a6;
+      --van-ban-phu: #a3a8b3;
+      --thanh-cong: #4caf86;
+      --nguy-hiem: #e05c6e;
+      --canh-bao: #f0c040;
+      --hover-nen: rgba(255, 255, 255, 0.08);
+      --hover-bo-loc: brightness(1.12);
+      --co-chu-tieu-de-chinh: 24px;
+      --co-chu-tieu-de-phu: 16px;
+      --co-chu-noi-dung: 14px;
+      --co-chu-co-ban: 13px;
+      --co-chu-phu: 11px;
     }
 
     @media (prefers-color-scheme: light) {
-      :root:not([data-theme="dark"]) {
-        --bg: #e7e4f0;
-        --surface: #f7f6fb;
-        --surface2: #eeebf6;
-        --border: #d1cbe0;
-        --accent: #c95b0c;
-        --accent2: #86198f;
-        --text: #161423;
-        --text-muted: #524d6b;
-        --success: #047857;
-        --danger: #be123c;
-        --warning: #a16207;
-        --hover-bg: rgba(201, 91, 12, 0.08);
-        --hover-border: rgba(201, 91, 12, 0.35);
-        --hover-filter: brightness(0.97);
+      :root:not([data-chu-de="dark"]) {
+        --nen: #eef2f8;
+        --be-mat: #ffffff;
+        --be-mat-phu: #e5ebf5;
+        --vien: rgba(30, 58, 138, 0.12);
+        --mau-nhan-chinh: #2451b8;
+        --mau-nhan-gradient: linear-gradient(135deg, #3366cc 0%, #1e3a8a 100%);
+        --mau-nhan-gradient-hover: linear-gradient(135deg, #3b72de 0%, #2447a3 100%);
+        --mau-nhan-chu: #1e40af;
+        --mau-nhan-vien: rgba(36, 81, 184, 0.30);
+        --mau-nhan-nen-nhe: rgba(36, 81, 184, 0.10);
+        --mau-nhan-bong: rgba(30, 58, 138, 0.18);
+        --nhan-mau: var(--mau-nhan-chu);
+        --mau-nhan-phu: #2451b8;
+        --van-ban: #172033;
+        --van-ban-da-tat-tieng: #4f5d75;
+        --van-ban-phu: #64748b;
+        --thanh-cong: #047857;
+        --nguy-hiem: #be123c;
+        --canh-bao: #a16207;
+        --hover-nen: rgba(36, 81, 184, 0.10);
+        --hover-bo-loc: brightness(0.97);
       }
     }
 
-    html[data-theme="light"] {
-      --bg: #e7e4f0;
-      --surface: #f7f6fb;
-      --surface2: #eeebf6;
-      --border: #d1cbe0;
-      --accent: #c95b0c;
-      --accent2: #86198f;
-      --text: #161423;
-      --text-muted: #524d6b;
-      --success: #047857;
-      --danger: #be123c;
-      --warning: #a16207;
-      --hover-bg: rgba(201, 91, 12, 0.08);
-      --hover-border: rgba(201, 91, 12, 0.35);
-      --hover-filter: brightness(0.97);
+    html[data-chu-de="light"] {
+      --nen: #eef2f8;
+      --be-mat: #ffffff;
+      --be-mat-phu: #e5ebf5;
+      --vien: rgba(30, 58, 138, 0.12);
+      --mau-nhan-chinh: #2451b8;
+      --mau-nhan-gradient: linear-gradient(135deg, #3366cc 0%, #1e3a8a 100%);
+      --mau-nhan-gradient-hover: linear-gradient(135deg, #3b72de 0%, #2447a3 100%);
+      --mau-nhan-chu: #1e40af;
+      --mau-nhan-vien: rgba(36, 81, 184, 0.30);
+      --mau-nhan-nen-nhe: rgba(36, 81, 184, 0.10);
+      --mau-nhan-bong: rgba(30, 58, 138, 0.18);
+      --nhan-mau: var(--mau-nhan-chu);
+      --mau-nhan-phu: #2451b8;
+      --van-ban: #172033;
+      --van-ban-da-tat-tieng: #4f5d75;
+      --van-ban-phu: #64748b;
+      --thanh-cong: #047857;
+      --nguy-hiem: #be123c;
+      --canh-bao: #a16207;
+      --hover-nen: rgba(36, 81, 184, 0.10);
+      --hover-bo-loc: brightness(0.97);
     }
 
-    html[data-theme="light"] #theme-icon-sun { display: block !important; }
-    html[data-theme="light"] #theme-icon-moon { display: none !important; }
-    html:not([data-theme="light"]) #theme-icon-sun { display: none !important; }
-    html:not([data-theme="light"]) #theme-icon-moon { display: block !important; }
+    html[data-chu-de="light"] #chu-de-icon-mat-troi { display: block !important; }
+    html[data-chu-de="light"] #chu-de-icon-mat-trang { display: none !important; }
+    html:not([data-chu-de="light"]) #chu-de-icon-mat-troi { display: none !important; }
+    html:not([data-chu-de="light"]) #chu-de-icon-mat-trang { display: block !important; }
 
     /* Huy hiệu khuyên dùng chữ R */
-    .theme-recommend-badge {
+    .chu-de-khuyen-dung-huy-hieu {
       position: absolute;
       bottom: 4px;
       right: 5px;
@@ -84,204 +111,199 @@
       pointer-events: none;
       font-family: system-ui, -apple-system, sans-serif;
     }
-    html[data-theme="light"] .theme-recommend-badge { display: none !important; }
-    html:not([data-theme="light"]) .theme-recommend-badge { display: block !important; }
+    html[data-chu-de="light"] .chu-de-khuyen-dung-huy-hieu { display: none !important; }
+    html:not([data-chu-de="light"]) .chu-de-khuyen-dung-huy-hieu { display: block !important; }
 
     /* Giao diện sáng */
-    html[data-theme="light"] .sidebar {
-      background-color: var(--surface);
-      border-right: 1px solid var(--border);
-      box-shadow: 1px 0 3px rgba(24, 21, 40, 0.03);
+    html[data-chu-de="light"] .thanh-ben {
+      background-color: var(--be-mat);
+      border-right: 1px solid var(--vien);
+      box-shadow: 1px 0 3px rgba(15, 23, 42, 0.03);
     }
 
-    html[data-theme="light"] .nav-item.active {
-      background: rgba(201, 91, 12, 0.11);
-      color: var(--accent);
+    html[data-chu-de="light"] .dieu-huong-muc.hoat-dong {
+      background: var(--mau-nhan-nen-nhe);
+      color: var(--mau-nhan-chu);
     }
 
-    html[data-theme="light"] .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      box-shadow: 0 2px 8px rgba(24, 21, 40, 0.04), 0 12px 28px -6px rgba(24, 21, 40, 0.06);
+    html[data-chu-de="light"] .the {
+      background: var(--be-mat);
+      border: 1px solid var(--vien);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04), 0 12px 28px -6px rgba(15, 23, 42, 0.06);
     }
 
-    html[data-theme="light"] .steps-list li::before {
-      background: var(--surface2);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      box-shadow: 0 1px 2px rgba(24, 21, 40, 0.04);
+    html[data-chu-de="light"] .cac-buoc-danh-sach li::before {
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
+      color: var(--nhan-mau);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
 
-    html[data-theme="light"] a.link-text {
-      color: var(--accent);
-      border-bottom-color: rgba(201, 91, 12, 0.4);
+    html[data-chu-de="light"] a.lien-ket-van-ban {
+      color: var(--mau-nhan-chu);
+      border-bottom-color: var(--mau-nhan-vien);
     }
 
-    html[data-theme="light"] a.link-text:hover {
-      color: #9a3412;
-      border-bottom-color: #9a3412;
+    html[data-chu-de="light"] a.lien-ket-van-ban:hover {
+      color: var(--mau-nhan-chinh);
+      border-bottom-color: var(--mau-nhan-chinh);
     }
 
-    html[data-theme="light"] .alert {
+    html[data-chu-de="light"] .hop-canh-bao {
       background: #f5f0e1;
       border: 1px solid #dfd2af;
       border-left: 4px solid #b45309;
     }
 
-    html[data-theme="light"] .alert-icon {
+    html[data-chu-de="light"] .canh-bao-icon {
       color: #b45309;
     }
 
-    html[data-theme="light"] .alert-content > strong:first-child {
+    html[data-chu-de="light"] .canh-bao-noi-dung > strong:first-child {
       color: #92400e;
     }
 
-    html[data-theme="light"] .alert.canh-bao-sao {
+    html[data-chu-de="light"] .hop-canh-bao.canh-bao-sao {
       background: #e9f0f8;
       border: 1px solid #bfd1e6;
       border-left: 4px solid #0369a1;
     }
 
-    html[data-theme="light"] .alert.canh-bao-sao .alert-icon,
-    html[data-theme="light"] .alert.canh-bao-sao .alert-content > strong:first-child {
+    html[data-chu-de="light"] .hop-canh-bao.canh-bao-sao .canh-bao-icon,
+    html[data-chu-de="light"] .hop-canh-bao.canh-bao-sao .canh-bao-noi-dung > strong:first-child {
       color: #0369a1;
     }
 
-    html[data-theme="light"] .chu-luu-y {
+    html[data-chu-de="light"] .chu-luu-y {
       color: #78350f;
     }
 
-    html[data-theme="light"] .badge.info {
+    html[data-chu-de="light"] .huy-hieu.thong-tin {
       background: rgba(3, 105, 161, 0.10);
       color: #0369a1;
       border-color: rgba(3, 105, 161, 0.28);
     }
 
-    html[data-theme="light"] .badge.recommend {
+    html[data-chu-de="light"] .huy-hieu.khuyen-dung {
       background: rgba(4, 120, 87, 0.10);
       color: #047857;
       border-color: rgba(4, 120, 87, 0.28);
     }
 
-    html[data-theme="light"] .badge.warning {
+    html[data-chu-de="light"] .huy-hieu.canh-bao {
       background: rgba(190, 18, 60, 0.09);
       color: #be123c;
       border-color: rgba(190, 18, 60, 0.26);
     }
 
-    html[data-theme="light"] .badge.ca-nhan-hoa {
-      background: rgba(134, 25, 143, 0.09);
-      color: #86198f;
-      border-color: rgba(134, 25, 143, 0.26);
+    html[data-chu-de="light"] .huy-hieu.ca-nhan-hoa {
+      background: var(--mau-nhan-nen-nhe);
+      color: var(--mau-nhan-chu);
+      border-color: var(--mau-nhan-vien);
     }
 
-    html[data-theme="light"] .the-sao {
+    html[data-chu-de="light"] .the-sao {
       background: #f5f0e1;
       color: #b45309;
       border-color: #dec892;
     }
 
-    html[data-theme="light"] .the-sao.dac-biet {
-      background: #e7f3ec;
-      color: #b45309;
-      border-color: #9ecdb4;
-    }
-
-    html[data-theme="light"] .support-block {
+    html[data-chu-de="light"] .ho-tro-khoi {
       background: transparent;
       border: none;
-      border-top: 1px dashed var(--border);
+      border-top: 1px dashed var(--vien);
       padding: 20px 0 0 0;
       gap: 12px;
     }
 
-    html[data-theme="light"] .support-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      box-shadow: 0 1px 3px rgba(24, 21, 40, 0.04);
+    html[data-chu-de="light"] .ho-tro-muc {
+      background: var(--be-mat);
+      border: 1px solid var(--vien);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
 
-    html[data-theme="light"] .support-item:hover {
-      border-color: #b8b0cc;
-      box-shadow: 0 4px 12px rgba(24, 21, 40, 0.08);
-      background: #faf9fd;
+    html[data-chu-de="light"] .ho-tro-muc:hover {
+      border-color: var(--mau-nhan-vien);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+      background: var(--be-mat-phu);
     }
 
-    html[data-theme="light"] .sp-rate-item .sp-icon-box {
+    html[data-chu-de="light"] .ho-tro-danh-gia-muc .ho-tro-icon-hop {
       background: #f5f0e1;
       color: #b45309;
       border: 1px solid #dfd2af;
     }
 
-    html[data-theme="light"] .link-rate {
+    html[data-chu-de="light"] .lien-ket-ti-le {
       color: #92400e;
     }
 
-    html[data-theme="light"] .link-rate:hover {
+    html[data-chu-de="light"] .lien-ket-ti-le:hover {
       color: #b45309;
     }
 
-    html[data-theme="light"] .sp-mail-item .sp-icon-box {
+    html[data-chu-de="light"] .ho-tro-thu-muc .ho-tro-icon-hop {
       background: #e9f0f8;
       color: #0369a1;
       border: 1px solid #bfd1e6;
     }
 
-    html[data-theme="light"] .link-mail {
+    html[data-chu-de="light"] .lien-ket-thu {
       color: #0369a1;
     }
 
-    html[data-theme="light"] .link-mail:hover {
+    html[data-chu-de="light"] .lien-ket-thu:hover {
       color: #075985;
     }
 
-    html[data-theme="light"] .sp-donate-item .sp-icon-box {
+    html[data-chu-de="light"] .ho-tro-ung-ho-muc .ho-tro-icon-hop {
       background: #f8ecee;
       color: #be123c;
       border: 1px solid #e6bfc7;
     }
 
-    html[data-theme="light"] .link-donate {
+    html[data-chu-de="light"] .lien-ket-ung-ho {
       color: #be123c;
     }
 
-    html[data-theme="light"] .link-donate:hover {
+    html[data-chu-de="light"] .lien-ket-ung-ho:hover {
       color: #e11d48;
     }
 
-    html[data-theme="light"] .github-link {
-      background: var(--surface2);
-      border: 1px solid var(--border);
-      box-shadow: 0 1px 2px rgba(24, 21, 40, 0.04);
+    html[data-chu-de="light"] .lien-ket-ma-nguon {
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
 
-    html[data-theme="light"] .theme-toggle-btn {
-      background: var(--surface2);
-      border: 1px solid var(--border);
-      box-shadow: 0 1px 2px rgba(24, 21, 40, 0.04);
+    html[data-chu-de="light"] .chu-de-cong-tac-nut {
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
 
-    html[data-theme="light"] .note {
-      background: var(--surface2);
-      border: 1px dashed var(--border);
-      color: var(--text);
+    html[data-chu-de="light"] .ghi-chu {
+      background: var(--be-mat-phu);
+      border: 1px dashed var(--vien);
+      color: var(--van-ban);
     }
 
-    html[data-theme="light"] code {
-      background: var(--surface2);
-      border: 1px solid var(--border);
-      color: var(--accent2);
+    html[data-chu-de="light"] code {
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
+      color: var(--mau-nhan-phu);
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      outline: none;
     }
 
     body {
-      background-color: var(--bg);
-      color: var(--text);
+      background-color: var(--nen);
+      color: var(--van-ban);
       font-family: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
       line-height: 1.6;
       display: flex;
@@ -289,45 +311,45 @@
       overflow: hidden;
     }
 
-    .sidebar {
+    .thanh-ben {
       width: 260px;
-      background-color: var(--surface);
-      border-right: 1px solid var(--border);
+      background-color: var(--be-mat);
+      border-right: 1px solid var(--vien);
       display: flex;
       flex-direction: column;
       flex-shrink: 0;
       z-index: 10;
     }
 
-    .sidebar-header {
+    .thanh-ben-dau-trang {
       padding: 35px 20px 25px;
       text-align: center;
     }
 
-    .sidebar-header h1 {
-      font-size: 26px;
+    .thanh-ben-dau-trang h1 {
+      font-size: var(--co-chu-tieu-de-chinh);
       margin: 0;
       letter-spacing: 0.5px;
     }
 
-    .sidebar-header h1 span {
-      color: var(--accent);
+    .thanh-ben-dau-trang h1 span {
+      color: var(--nhan-mau);
     }
 
     /* === Thanh bên và thẻ nội dung === */
-    .sidebar-nav {
+    .thanh-ben-dieu-huong {
       display: flex;
       flex-direction: column;
       padding: 0 16px;
       gap: 6px;
     }
 
-    .nav-item {
+    .dieu-huong-muc {
       background: transparent;
       border: none;
-      color: var(--text-muted);
+      color: var(--van-ban-da-tat-tieng);
       font-family: inherit;
-      font-size: 14.5px;
+      font-size: var(--co-chu-noi-dung);
       font-weight: 500;
       text-align: left;
       padding: 12px 16px;
@@ -339,62 +361,61 @@
       transition: all 0.2s ease;
     }
 
-    .nav-item svg {
+    .dieu-huong-muc svg {
       opacity: 0.7;
       transition: opacity 0.2s;
     }
 
-    .nav-item:hover {
-      background: var(--hover-bg);
-      color: var(--text);
-      filter: var(--hover-filter);
+    .dieu-huong-muc:hover {
+      background: var(--mau-nhan-nen-nhe);
+      color: var(--mau-nhan-chu);
     }
 
-    .nav-item.active {
-      background: rgba(232, 160, 69, 0.12);
-      color: var(--accent);
+    .dieu-huong-muc.hoat-dong {
+      background: var(--mau-nhan-nen-nhe);
+      color: var(--mau-nhan-chu);
       font-weight: 600;
     }
 
-    .nav-item.active svg {
+    .dieu-huong-muc.hoat-dong svg {
       opacity: 1;
     }
 
-    .sidebar-footer {
+    .thanh-ben-chan-trang {
       margin-top: auto;
       padding: 20px;
-      border-top: 1px dashed var(--border);
+      border-top: 1px dashed var(--vien);
     }
 
-    .github-link {
+    .lien-ket-ma-nguon {
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      background: var(--surface2);
-      color: var(--text-muted);
+      background: var(--be-mat-phu);
+      color: var(--van-ban-da-tat-tieng);
       text-decoration: none;
       height: 40px;
       box-sizing: border-box;
       padding: 0 14px;
       border-radius: 8px;
-      font-size: 13px;
+      font-size: var(--co-chu-noi-dung);
       font-weight: 500;
-      border: 1px solid var(--border);
+      border: 1px solid var(--vien);
       transition: all 0.2s;
     }
 
-    .github-link:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      background: var(--hover-bg);
-      filter: var(--hover-filter);
+    .lien-ket-ma-nguon:hover {
+      border-color: var(--nhan-mau);
+      color: var(--nhan-mau);
+      background: var(--hover-nen);
+      filter: var(--hover-bo-loc);
     }
 
-    .theme-toggle-btn {
-      background: var(--surface2);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
+    .chu-de-cong-tac-nut {
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
+      color: var(--van-ban-da-tat-tieng);
       width: 40px;
       height: 40px;
       display: flex;
@@ -407,44 +428,44 @@
       position: relative;
     }
 
-    .theme-toggle-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      background: var(--hover-bg);
-      filter: var(--hover-filter);
+    .chu-de-cong-tac-nut:hover {
+      border-color: var(--nhan-mau);
+      color: var(--nhan-mau);
+      background: var(--hover-nen);
+      filter: var(--hover-bo-loc);
     }
 
-    .main-content {
+    .chinh-noi-dung {
       flex: 1;
       overflow-y: auto;
       padding: 40px 40px;
       scroll-behavior: smooth;
     }
 
-    .main-content::-webkit-scrollbar {
+    .chinh-noi-dung::-webkit-scrollbar {
       width: 6px;
     }
 
-    .main-content::-webkit-scrollbar-track {
+    .chinh-noi-dung::-webkit-scrollbar-track {
       background: transparent;
     }
 
-    .main-content::-webkit-scrollbar-thumb {
-      background: var(--border);
+    .chinh-noi-dung::-webkit-scrollbar-thumb {
+      background: var(--vien);
       border-radius: 10px;
     }
 
-    .content-container {
+    .noi-dung-khung-chua {
       max-width: 800px;
       margin: 0 auto;
     }
 
-    .content-section {
+    .noi-dung-phan {
       display: none;
       animation: fadeIn 0.3s ease;
     }
 
-    .content-section.active {
+    .noi-dung-phan.hoat-dong {
       display: block;
     }
 
@@ -458,24 +479,24 @@
       }
     }
 
-    .page-title {
-      font-size: 26px;
+    .trang-tieu-de {
+      font-size: var(--co-chu-tieu-de-chinh);
       margin-bottom: 8px;
-      color: var(--text);
+      color: var(--van-ban);
     }
 
-    .page-desc {
-      color: var(--text-muted);
-      font-size: 15px;
+    .trang-mo-ta {
+      color: var(--van-ban-da-tat-tieng);
+      font-size: var(--co-chu-noi-dung);
       margin-bottom: 35px;
       padding-bottom: 20px;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--vien);
     }
 
-    .alert {
+    .hop-canh-bao {
       background: rgba(240, 192, 64, 0.1);
       border: 1px solid rgba(240, 192, 64, 0.3);
-      border-left: 4px solid var(--warning);
+      border-left: 4px solid var(--canh-bao);
       padding: 16px 20px;
       border-radius: 8px;
       margin-bottom: 30px;
@@ -484,27 +505,27 @@
       align-items: flex-start;
     }
 
-    .alert-icon {
-      color: var(--warning);
+    .canh-bao-icon {
+      color: var(--canh-bao);
       flex-shrink: 0;
       margin-top: 2px;
     }
 
-    .alert-content > strong:first-child {
-      color: var(--warning);
+    .canh-bao-noi-dung > strong:first-child {
+      color: var(--canh-bao);
       display: block;
       margin-bottom: 4px;
-      font-size: 15px;
+      font-size: var(--co-chu-tieu-de-phu);
     }
 
-    .alert-content p {
-      font-size: 13.5px;
-      color: var(--text);
+    .canh-bao-noi-dung p {
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban);
     }
 
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
+    .the {
+      background: var(--be-mat);
+      border: 1px solid var(--vien);
       border-radius: 12px;
       padding: 30px;
       margin-bottom: 30px;
@@ -512,24 +533,24 @@
     }
 
     /* === Đầu thẻ, huy hiệu và cảnh báo === */
-    .card-header {
+    .the-dau-trang {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 20px;
-      border-bottom: 1px dashed var(--border);
+      border-bottom: 1px dashed var(--vien);
       padding-bottom: 15px;
     }
 
-    .card-title {
-      color: var(--text);
-      font-size: 20px;
+    .the-tieu-de {
+      color: var(--van-ban);
+      font-size: var(--co-chu-tieu-de-phu);
       font-weight: 600;
     }
 
-    .badge {
-      font-size: 11px;
+    .huy-hieu {
+      font-size: var(--co-chu-noi-dung);
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 99px;
@@ -537,37 +558,43 @@
       letter-spacing: 0.5px;
     }
 
-    .badge.recommend {
+    .huy-hieu.khuyen-dung {
       background: rgba(76, 175, 134, 0.15);
-      color: var(--success);
+      color: var(--thanh-cong);
       border: 1px solid rgba(76, 175, 134, 0.3);
     }
 
-    .badge.warning {
+    .huy-hieu.canh-bao {
       background: rgba(224, 92, 110, 0.15);
-      color: var(--danger);
+      color: var(--nguy-hiem);
       border: 1px solid rgba(224, 92, 110, 0.3);
     }
 
-    .card-desc {
-      color: var(--text-muted);
-      margin-bottom: 25px;
-      font-size: 14.5px;
+    .huy-hieu.kiem-thu-trang-thai {
+      margin-left: auto;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
-    .steps-list {
+    .the-mo-ta {
+      color: var(--van-ban-da-tat-tieng);
+      margin-bottom: 25px;
+      font-size: var(--co-chu-noi-dung);
+    }
+
+    .cac-buoc-danh-sach {
       list-style: none;
       counter-reset: step-counter;
     }
 
-    .steps-list li {
+    .cac-buoc-danh-sach li {
       position: relative;
       padding-left: 45px;
       margin-bottom: 20px;
-      font-size: 14.5px;
+      font-size: var(--co-chu-noi-dung);
     }
 
-    .steps-list li::before {
+    .cac-buoc-danh-sach li::before {
       counter-increment: step-counter;
       content: counter(step-counter);
       position: absolute;
@@ -575,80 +602,80 @@
       top: -2px;
       width: 28px;
       height: 28px;
-      background: var(--surface2);
-      border: 1px solid var(--border);
-      color: var(--accent);
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
+      color: var(--nhan-mau);
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 600;
-      font-size: 13px;
+      font-size: var(--co-chu-noi-dung);
     }
 
-    a.link-text {
-      color: var(--accent);
+    a.lien-ket-van-ban {
+      color: var(--mau-nhan-chu);
       text-decoration: none;
       font-weight: 500;
-      border-bottom: 1px dashed rgba(232, 160, 69, 0.4);
+      border-bottom: 1px dashed var(--mau-nhan-vien);
       transition: all 0.2s;
     }
 
-    a.link-text:hover {
-      color: #ffb85c;
-      border-bottom: 1px solid #ffb85c;
+    a.lien-ket-van-ban:hover {
+      color: var(--mau-nhan-chinh);
+      border-bottom: 1px solid var(--mau-nhan-chinh);
     }
 
     code {
-      background: var(--surface2);
+      background: var(--be-mat-phu);
       padding: 3px 6px;
       border-radius: 4px;
-      color: var(--accent2);
+      color: var(--mau-nhan-phu);
       font-family: monospace;
-      font-size: 13px;
-      border: 1px solid var(--border);
+      font-size: var(--co-chu-noi-dung);
+      border: 1px solid var(--vien);
     }
 
-    .note {
-      background: var(--surface2);
+    .ghi-chu {
+      background: var(--be-mat-phu);
       border-radius: 6px;
       padding: 12px 15px;
       margin-top: 10px;
-      font-size: 13.5px;
-      color: var(--text-muted);
-      border: 1px dashed var(--border);
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban-da-tat-tieng);
+      border: 1px dashed var(--vien);
     }
 
-    .info-grid {
+    .thong-tin-luoi {
       display: flex;
       flex-direction: column;
       gap: 16px;
-      font-size: 15px;
+      font-size: var(--co-chu-noi-dung);
     }
 
-    .info-row {
+    .thong-tin-hang {
       display: flex;
       align-items: flex-start;
-      color: var(--text);
+      color: var(--van-ban);
       padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--vien);
     }
 
-    .info-row:last-child {
+    .thong-tin-hang:last-child {
       border-bottom: none;
       padding-bottom: 0;
     }
 
-    .info-row strong {
-      color: var(--text);
+    .thong-tin-hang strong {
+      color: var(--van-ban);
       min-width: 140px;
       flex-shrink: 0;
     }
 
-    .support-block {
+    .ho-tro-khoi {
       background: transparent;
       border: none;
-      border-top: 1px dashed var(--border);
+      border-top: 1px dashed var(--vien);
       padding: 20px 0 0 0;
       display: flex;
       flex-direction: column;
@@ -656,24 +683,24 @@
       margin-top: 24px;
     }
 
-    .support-item {
+    .ho-tro-muc {
       display: flex;
       align-items: center;
       gap: 16px;
       padding: 14px 18px;
       border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--surface2);
+      border: 1px solid var(--vien);
+      background: var(--be-mat-phu);
       transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
-    .support-item:hover {
+    .ho-tro-muc:hover {
       border-color: rgba(255, 255, 255, 0.16);
       transform: translateY(-1.5px);
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
     }
 
-    .sp-icon-box {
+    .ho-tro-icon-hop {
       width: 42px;
       height: 42px;
       border-radius: 10px;
@@ -684,36 +711,36 @@
       transition: transform 0.2s;
     }
 
-    .support-item:hover .sp-icon-box {
+    .ho-tro-muc:hover .ho-tro-icon-hop {
       transform: scale(1.05);
     }
 
-    .sp-text-group {
+    .ho-tro-van-ban-nhom {
       flex: 1;
       min-width: 0;
     }
 
-    .sp-title {
-      font-size: 14.5px;
+    .ho-tro-tieu-de {
+      font-size: var(--co-chu-tieu-de-phu);
       font-weight: 700;
-      color: var(--text);
+      color: var(--van-ban);
       margin-bottom: 2px;
     }
 
-    .sp-desc {
-      font-size: 13.5px;
-      color: var(--text-muted);
+    .ho-tro-mo-ta {
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban-da-tat-tieng);
       line-height: 1.5;
     }
 
     /* Biểu tượng và liên kết hỗ trợ */
-    .sp-rate-item .sp-icon-box {
+    .ho-tro-danh-gia-muc .ho-tro-icon-hop {
       background: rgba(245, 158, 11, 0.12);
       color: #fbbf24;
       border: 1px solid rgba(245, 158, 11, 0.25);
     }
 
-    .link-rate {
+    .lien-ket-ti-le {
       color: #fbbf24;
       font-weight: 600;
       text-decoration: none;
@@ -721,18 +748,18 @@
       transition: all 0.2s;
     }
 
-    .link-rate:hover {
+    .lien-ket-ti-le:hover {
       color: #f59e0b;
       border-bottom-style: solid;
     }
 
-    .sp-mail-item .sp-icon-box {
+    .ho-tro-thu-muc .ho-tro-icon-hop {
       background: rgba(56, 189, 248, 0.12);
       color: #38bdf8;
       border: 1px solid rgba(56, 189, 248, 0.25);
     }
 
-    .link-mail {
+    .lien-ket-thu {
       color: #38bdf8;
       font-weight: 600;
       text-decoration: none;
@@ -740,18 +767,18 @@
       transition: all 0.2s;
     }
 
-    .link-mail:hover {
+    .lien-ket-thu:hover {
       color: #0284c7;
       border-bottom-style: solid;
     }
 
-    .sp-donate-item .sp-icon-box {
+    .ho-tro-ung-ho-muc .ho-tro-icon-hop {
       background: rgba(244, 63, 94, 0.12);
       color: #fb7185;
       border: 1px solid rgba(244, 63, 94, 0.25);
     }
 
-    .link-donate {
+    .lien-ket-ung-ho {
       color: #fb7185;
       font-weight: 600;
       text-decoration: none;
@@ -759,33 +786,33 @@
       transition: all 0.2s;
     }
 
-    .link-donate:hover {
+    .lien-ket-ung-ho:hover {
       color: #e11d48;
       border-bottom-style: solid;
     }
 
-    .badge.info {
+    .huy-hieu.thong-tin {
       background: rgba(56, 189, 248, 0.15);
       color: #38bdf8;
       border: 1px solid rgba(56, 189, 248, 0.3);
     }
 
     /* === Cài đặt tiện ích mở rộng === */
-    .setting-row-box {
+    .cai-dat-hang-hop {
       display: flex;
       flex-direction: column;
       gap: 8px;
     }
 
-    .setting-field-label {
-      font-size: 14px;
+    .cai-dat-truong-nhan {
+      font-size: var(--co-chu-noi-dung);
       font-weight: 600;
-      color: var(--text);
+      color: var(--van-ban);
     }
 
-    .field-hint {
-      font-size: 12.5px;
-      color: var(--text-muted);
+    .truong-goi-y {
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban-da-tat-tieng);
       margin-top: 4px;
       line-height: 1.5;
     }
@@ -795,7 +822,7 @@
       margin-top: 32px;
       margin-bottom: 16px;
       padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--vien);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -804,14 +831,14 @@
     }
 
     .tieu-de-nhom {
-      font-size: 17px;
+      font-size: var(--co-chu-tieu-de-phu);
       font-weight: 700;
-      color: var(--accent);
+      color: var(--nhan-mau);
     }
 
     .mo-ta-nhom {
-      font-size: 12.5px;
-      color: var(--text-muted);
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban-da-tat-tieng);
     }
 
     .the-sao {
@@ -826,12 +853,6 @@
       white-space: nowrap;
     }
 
-    .the-sao.dac-biet {
-      background: rgba(16, 185, 129, 0.14);
-      color: #fbbf24;
-      border-color: rgba(16, 185, 129, 0.45);
-    }
-
     .sao-bieu-tuong {
       width: 14px;
       height: 14px;
@@ -839,70 +860,70 @@
       flex-shrink: 0;
     }
 
-    .alert.canh-bao-sao {
+    .hop-canh-bao.canh-bao-sao {
       background: rgba(56, 189, 248, 0.08);
       border-color: rgba(56, 189, 248, 0.28);
       margin-bottom: 18px;
     }
 
-    .alert.canh-bao-sao .alert-icon,
-    .alert.canh-bao-sao .alert-content > strong:first-child {
+    .hop-canh-bao.canh-bao-sao .canh-bao-icon,
+    .hop-canh-bao.canh-bao-sao .canh-bao-noi-dung > strong:first-child {
       color: #38bdf8;
     }
 
     .chu-luu-y {
-      color: var(--warning);
+      color: var(--canh-bao);
     }
 
-    .badge.ca-nhan-hoa {
-      background: rgba(196, 92, 138, 0.15);
-      color: var(--accent2);
-      border: 1px solid rgba(196, 92, 138, 0.3);
+    .huy-hieu.ca-nhan-hoa {
+      background: var(--mau-nhan-nen-nhe);
+      color: var(--mau-nhan-chu);
+      border: 1px solid var(--mau-nhan-vien);
     }
 
     /* Ô chọn tên miền */
-    .domain-combo-wrap {
+    .ten-mien-ket-hop-boc {
       position: relative;
       width: 100%;
       max-width: 440px;
     }
 
-    .domain-input-box {
+    .ten-mien-nhap-lieu-hop {
       display: flex;
       align-items: center;
-      background: var(--surface2);
-      border: 1px solid var(--border);
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
       border-radius: 8px;
       padding: 0 8px 0 12px;
       transition: all 0.2s ease;
     }
 
-    .domain-input-box:focus-within {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 2px rgba(232, 160, 69, 0.2);
+    .ten-mien-nhap-lieu-hop:focus-within {
+      border-color: var(--mau-nhan-chinh);
+      box-shadow: 0 0 0 2px var(--mau-nhan-nen-nhe);
     }
 
-    .domain-input-icon {
-      color: var(--text-muted);
+    .ten-mien-nhap-lieu-icon {
+      color: var(--van-ban-da-tat-tieng);
       flex-shrink: 0;
       margin-right: 8px;
     }
 
-    .domain-text-input {
+    .ten-mien-van-ban-nhap-lieu {
       flex: 1;
       background: transparent;
       border: none;
       outline: none;
-      color: var(--text);
-      font-size: 14px;
+      color: var(--van-ban);
+      font-size: var(--co-chu-noi-dung);
       font-family: inherit;
       padding: 10px 0;
     }
 
-    .domain-arrow-btn {
+    .ten-mien-mui-ten-nut {
       background: transparent;
       border: none;
-      color: var(--text-muted);
+      color: var(--van-ban-da-tat-tieng);
       cursor: pointer;
       padding: 6px;
       display: flex;
@@ -912,18 +933,18 @@
       transition: all 0.2s;
     }
 
-    .domain-arrow-btn:hover {
-      color: var(--accent);
-      background: var(--hover-bg);
+    .ten-mien-mui-ten-nut:hover {
+      color: var(--nhan-mau);
+      background: var(--hover-nen);
     }
 
-    .domain-options-menu {
+    .ten-mien-tuy-chon-trinh-don {
       position: absolute;
       top: calc(100% + 6px);
       left: 0;
       right: 0;
-      background: var(--surface);
-      border: 1px solid var(--border);
+      background: var(--be-mat);
+      border: 1px solid var(--vien);
       border-radius: 8px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
       z-index: 100;
@@ -934,64 +955,64 @@
       padding: 6px;
     }
 
-    .domain-options-menu.show {
+    .ten-mien-tuy-chon-trinh-don.hien {
       display: flex;
     }
 
-    .domain-opt-item {
+    .ten-mien-tuy-chon-muc {
       display: flex;
       align-items: center;
       justify-content: space-between;
       padding: 8px 12px;
       border-radius: 6px;
       cursor: pointer;
-      font-size: 13.5px;
-      color: var(--text);
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban);
       transition: all 0.15s;
     }
 
-    .domain-opt-item:hover {
-      background: var(--hover-bg);
-      color: var(--accent);
+    .ten-mien-tuy-chon-muc:hover {
+      background: var(--hover-nen);
+      color: var(--nhan-mau);
     }
 
-    .domain-opt-item.selected {
-      background: rgba(232, 160, 69, 0.15);
-      color: var(--accent);
+    .ten-mien-tuy-chon-muc.da-chon {
+      background: var(--mau-nhan-nen-nhe);
+      color: var(--mau-nhan-chu);
       font-weight: 600;
     }
 
-    .domain-opt-tag {
-      font-size: 10.5px;
+    .ten-mien-tuy-chon-the {
+      font-size: var(--co-chu-noi-dung);
       padding: 2px 6px;
       border-radius: 4px;
-      background: var(--surface2);
-      color: var(--text-muted);
-      border: 1px solid var(--border);
+      background: var(--be-mat-phu);
+      color: var(--van-ban-da-tat-tieng);
+      border: 1px solid var(--vien);
     }
 
-    .domain-opt-tag.tag-verified {
+    .ten-mien-tuy-chon-the.the-da-xac-minh {
       background: rgba(34, 197, 94, 0.12);
       color: #22c55e;
       border-color: rgba(34, 197, 94, 0.3);
       font-weight: 600;
     }
 
-    .domain-group-title {
-      font-size: 10.5px;
+    .ten-mien-nhom-tieu-de {
+      font-size: var(--co-chu-noi-dung);
       font-weight: 700;
-      color: var(--text-muted);
+      color: var(--van-ban-da-tat-tieng);
       text-transform: uppercase;
       letter-spacing: 0.5px;
       padding: 6px 10px 2px;
       user-select: none;
     }
 
-    .domain-badge-r {
+    .ten-mien-huy-hieu-doc {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 11px;
+      font-size: var(--co-chu-noi-dung);
       font-weight: normal;
       color: #22c55e;
       background: rgba(34, 197, 94, 0.12);
@@ -1006,11 +1027,11 @@
       box-sizing: border-box;
     }
 
-    .domain-badge-u {
+    .ten-mien-huy-hieu-u {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 11px;
+      font-size: var(--co-chu-noi-dung);
       font-weight: normal;
       color: #f59e0b;
       background: rgba(245, 158, 11, 0.12);
@@ -1026,46 +1047,46 @@
     }
 
     /* Công tắc gạt */
-    .setting-list {
+    .cai-dat-danh-sach {
       display: flex;
       flex-direction: column;
       gap: 16px;
     }
 
-    .setting-item {
+    .cai-dat-muc {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
       padding: 14px 18px;
-      background: var(--surface2);
-      border: 1px solid var(--border);
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
       border-radius: 10px;
       transition: all 0.2s;
     }
 
-    .setting-item:hover {
+    .cai-dat-muc:hover {
       border-color: rgba(255, 255, 255, 0.15);
     }
 
-    .setting-info {
+    .cai-dat-thong-tin {
       flex: 1;
     }
 
-    .setting-name {
-      font-size: 15px;
+    .cai-dat-ten {
+      font-size: var(--co-chu-tieu-de-phu);
       font-weight: 600;
-      color: var(--text);
+      color: var(--van-ban);
       margin-bottom: 3px;
     }
 
-    .setting-subtext {
-      font-size: 13px;
-      color: var(--text-muted);
+    .cai-dat-chu-phu {
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban-da-tat-tieng);
       line-height: 1.4;
     }
 
-    .toggle {
+    .cong-tac {
       position: relative;
       width: 38px;
       height: 22px;
@@ -1073,22 +1094,22 @@
       flex-shrink: 0;
     }
 
-    .toggle input {
+    .cong-tac input {
       opacity: 0;
       width: 0;
       height: 0;
     }
 
-    .toggle-slider {
+    .cong-tac-thanh-truot {
       position: absolute;
       inset: 0;
-      background: var(--border);
+      background: var(--vien);
       border-radius: 99px;
       cursor: pointer;
       transition: 0.2s;
     }
 
-    .toggle-slider::before {
+    .cong-tac-thanh-truot::before {
       content: '';
       position: absolute;
       width: 16px;
@@ -1100,25 +1121,28 @@
       transition: 0.2s;
     }
 
-    .toggle input:checked + .toggle-slider {
-      background: var(--accent);
+    .cong-tac input:checked + .cong-tac-thanh-truot {
+      background: var(--mau-nhan-gradient);
+      background-origin: border-box;
+      background-clip: border-box;
+      border-color: transparent;
     }
 
-    .toggle input:checked + .toggle-slider::before {
+    .cong-tac input:checked + .cong-tac-thanh-truot::before {
       transform: translateX(16px);
     }
 
     /* Bảng chọn màu sắc */
-    .color-setting-grid {
+    .mau-cai-dat-luoi {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 18px;
       margin-bottom: 22px;
     }
 
-    .color-card {
-      background: var(--surface2);
-      border: 1px solid var(--border);
+    .mau-the {
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
       border-radius: 10px;
       padding: 16px;
       display: flex;
@@ -1126,38 +1150,38 @@
       gap: 12px;
     }
 
-    .color-card-title {
-      font-size: 14px;
+    .mau-the-tieu-de {
+      font-size: var(--co-chu-noi-dung);
       font-weight: 600;
-      color: var(--text);
+      color: var(--van-ban);
     }
 
-    .color-picker-row {
+    .mau-bo-chon-hang {
       display: flex;
       align-items: center;
       gap: 10px;
     }
 
-    .color-swatch-wrap {
+    .mau-o-mau-boc {
       width: 36px;
       height: 36px;
       border-radius: 8px;
       overflow: hidden;
-      border: 1px solid var(--border);
+      border: 1px solid var(--vien);
       flex-shrink: 0;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      background: #e8a045;
+      background: var(--mau-nhan-chinh);
       transition: transform 0.15s;
     }
 
-    .color-swatch-wrap:hover {
+    .mau-o-mau-boc:hover {
       transform: scale(1.05);
     }
 
-    .native-color-picker {
+    .goc-mau-bo-chon {
       opacity: 0;
       width: 100%;
       height: 100%;
@@ -1166,45 +1190,45 @@
       padding: 0;
     }
 
-    .color-hex-input {
+    .mau-hex-nhap-lieu {
       width: 85px;
       padding: 7px 10px;
       border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
+      border: 1px solid var(--vien);
+      background: var(--be-mat);
+      color: var(--van-ban);
       font-family: monospace;
-      font-size: 13px;
+      font-size: var(--co-chu-noi-dung);
       outline: none;
       text-transform: uppercase;
     }
 
-    .color-hex-input:focus {
-      border-color: var(--accent);
+    .mau-hex-nhap-lieu:focus {
+      border-color: var(--nhan-mau);
     }
 
-    .opacity-control {
+    .do-mo-dieu-khien {
       display: flex;
       align-items: center;
       gap: 8px;
       margin-left: auto;
-      font-size: 12px;
-      color: var(--text-muted);
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban-da-tat-tieng);
     }
 
-    .opacity-slider {
+    .do-mo-thanh-truot {
       width: 75px;
-      accent-color: var(--accent);
+      accent-color: var(--nhan-mau);
       cursor: pointer;
     }
 
-    .color-presets {
+    .mau-cac-mau-san {
       display: flex;
       gap: 8px;
       align-items: center;
     }
 
-    .preset-dot {
+    .mau-san-dau-cham {
       width: 22px;
       height: 22px;
       border-radius: 50%;
@@ -1213,89 +1237,89 @@
       transition: all 0.15s;
     }
 
-    .preset-dot:hover {
+    .mau-san-dau-cham:hover {
       transform: scale(1.15);
     }
 
-    .preset-dot.active {
+    .mau-san-dau-cham.hoat-dong {
       border-color: #ffffff;
-      box-shadow: 0 0 0 2px var(--accent);
+      box-shadow: 0 0 0 2px var(--nhan-mau);
     }
 
     /* Khung xem trước */
-    .preview-box-wrap {
-      background: var(--surface2);
-      border: 1px solid var(--border);
+    .xem-truoc-hop-boc {
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
       border-radius: 10px;
       padding: 16px 20px;
     }
 
-    .preview-header {
+    .xem-truoc-dau-trang {
       display: flex;
       align-items: center;
       justify-content: space-between;
       margin-bottom: 12px;
     }
 
-    .preview-title {
-      font-size: 13px;
+    .xem-truoc-tieu-de {
+      font-size: var(--co-chu-noi-dung);
       font-weight: 600;
-      color: var(--text-muted);
+      color: var(--van-ban-da-tat-tieng);
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
 
-    .btn-reset-preview {
+    .nut-dat-lai-xem-truoc {
       background: transparent;
       border: none;
-      color: var(--accent);
-      font-size: 12px;
+      color: var(--nhan-mau);
+      font-size: var(--co-chu-noi-dung);
       cursor: pointer;
       text-decoration: underline;
       font-family: inherit;
     }
 
-    .btn-reset-preview:hover {
+    .nut-dat-lai-xem-truoc:hover {
       filter: brightness(1.2);
     }
 
-    .reading-preview-content {
-      font-size: 15px;
+    .dang-doc-xem-truoc-noi-dung {
+      font-size: var(--co-chu-noi-dung);
       line-height: 1.8;
-      color: var(--text);
+      color: var(--van-ban);
       padding: 14px 16px;
-      background: var(--surface);
+      background: var(--be-mat);
       border-radius: 8px;
-      border: 1px solid var(--border);
+      border: 1px solid var(--vien);
     }
 
-    .preview-dim {
+    .xem-truoc-dim {
       opacity: 0.65;
     }
 
-    .preview-highlight-text {
+    .xem-truoc-noi-bat-van-ban {
       padding: 3px 8px;
       border-radius: 4px;
       font-weight: 600;
       transition: all 0.2s ease;
-      color: #e8a045;
-      background: rgba(232, 160, 69, 0.15);
+      color: var(--mau-nhan-chu);
+      background: var(--mau-nhan-nen-nhe);
     }
 
     /* Nhập và xuất dữ liệu */
-    .backup-actions-row {
+    .sao-luu-hanh-dong-hang {
       display: flex;
       gap: 12px;
       flex-wrap: wrap;
     }
 
-    .btn-setting-action {
+    .nut-cai-dat-hanh-dong {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       padding: 10px 18px;
       border-radius: 8px;
-      font-size: 13.5px;
+      font-size: var(--co-chu-noi-dung);
       font-weight: 600;
       cursor: pointer;
       font-family: inherit;
@@ -1303,114 +1327,142 @@
       border: 1px solid transparent;
     }
 
-    .btn-setting-action.btn-export {
-      background: var(--surface2);
-      border-color: var(--border);
-      color: var(--text);
+    .nut-cai-dat-hanh-dong.nut-xuat {
+      background: var(--be-mat-phu);
+      border-color: var(--vien);
+      color: var(--van-ban);
     }
 
-    .btn-setting-action.btn-export:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      background: var(--hover-bg);
+    .nut-cai-dat-hanh-dong.nut-xuat:hover {
+      border-color: var(--nhan-mau);
+      color: var(--nhan-mau);
+      background: var(--hover-nen);
       transform: translateY(-1px);
     }
 
-    .btn-setting-action.btn-import {
-      background: var(--accent);
+    .nut-cai-dat-hanh-dong.nut-nhap {
+      background: var(--mau-nhan-gradient);
+      background-origin: border-box;
+      background-clip: border-box;
       color: #ffffff;
-      border-color: var(--accent);
+      border-color: transparent;
     }
 
-    .btn-setting-action.btn-import:hover {
-      filter: brightness(1.1);
+    .nut-cai-dat-hanh-dong.nut-nhap:hover {
+      filter: brightness(1.08);
+      border-color: transparent;
       transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(232, 160, 69, 0.35);
+      box-shadow: 0 4px 12px var(--mau-nhan-bong);
     }
 
-    .settings-toast-msg {
+    .cai-dat-toast-tin-nhan {
       margin-top: 14px;
       padding: 10px 14px;
       border-radius: 6px;
-      font-size: 13px;
+      font-size: var(--co-chu-noi-dung);
       animation: fadeIn 0.2s ease;
     }
 
-    .settings-toast-msg.success {
+    .cai-dat-toast-tin-nhan.thanh-cong {
       background: rgba(76, 175, 134, 0.15);
       border: 1px solid rgba(76, 175, 134, 0.3);
-      color: var(--success);
+      color: var(--thanh-cong);
     }
 
-    .settings-toast-msg.error {
+    .cai-dat-toast-tin-nhan.loi {
       background: rgba(224, 92, 110, 0.15);
       border: 1px solid rgba(224, 92, 110, 0.3);
-      color: var(--danger);
+      color: var(--nguy-hiem);
+    }
+
+    .cai-dat-toast-tin-nhan.canh-bao {
+      background: rgba(240, 192, 64, 0.15);
+      border: 1px solid rgba(240, 192, 64, 0.35);
+      color: var(--canh-bao);
+    }
+
+    .cai-dat-toast-tin-nhan.thong-tin {
+      background: rgba(59, 130, 246, 0.15);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #60a5fa;
     }
 
     /* Giao diện sáng cho cài đặt */
-    html[data-theme="light"] .setting-item {
+    html[data-chu-de="light"] .cai-dat-muc {
       background: #ffffff;
-      border-color: var(--border);
-      box-shadow: 0 1px 3px rgba(24, 21, 40, 0.04);
+      border-color: var(--vien);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
-    html[data-theme="light"] .setting-item:hover {
+    html[data-chu-de="light"] .cai-dat-muc:hover {
       border-color: #cbd5e1;
     }
-    html[data-theme="light"] .color-card,
-    html[data-theme="light"] .preview-box-wrap {
+    html[data-chu-de="light"] .mau-the,
+    html[data-chu-de="light"] .xem-truoc-hop-boc {
       background: #ffffff;
-      border-color: var(--border);
-      box-shadow: 0 1px 3px rgba(24, 21, 40, 0.04);
+      border-color: var(--vien);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
-    html[data-theme="light"] .reading-preview-content {
-      background: var(--surface2);
-      border-color: var(--border);
+    html[data-chu-de="light"] .dang-doc-xem-truoc-noi-dung {
+      background: var(--be-mat-phu);
+      border-color: var(--vien);
     }
-    html[data-theme="light"] .domain-input-box {
+    html[data-chu-de="light"] .ten-mien-nhap-lieu-hop {
       background: #ffffff;
-      border-color: var(--border);
+      border-color: var(--vien);
     }
-    html[data-theme="light"] .domain-options-menu {
+    html[data-chu-de="light"] .ten-mien-tuy-chon-trinh-don {
       background: #ffffff;
-      border-color: var(--border);
-      box-shadow: 0 8px 24px rgba(24, 21, 40, 0.12);
+      border-color: var(--vien);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
     }
-    html[data-theme="light"] .domain-opt-item.selected {
-      background: rgba(242, 114, 18, 0.12);
-      color: var(--accent);
+    html[data-chu-de="light"] .ten-mien-tuy-chon-muc.da-chon {
+      background: var(--mau-nhan-nen-nhe);
+      color: var(--mau-nhan-chu);
     }
-    html[data-theme="light"] .domain-badge-r {
+    html[data-chu-de="light"] .ten-mien-huy-hieu-doc {
       background: rgba(34, 197, 94, 0.15);
       color: #16a34a;
       border-color: rgba(34, 197, 94, 0.4);
     }
-    html[data-theme="light"] .domain-badge-u {
+    html[data-chu-de="light"] .ten-mien-huy-hieu-u {
       background: rgba(245, 158, 11, 0.15);
       color: #d97706;
       border-color: rgba(245, 158, 11, 0.4);
     }
-    html[data-theme="light"] .domain-opt-tag.tag-verified {
+    html[data-chu-de="light"] .ten-mien-tuy-chon-the.the-da-xac-minh {
       background: rgba(34, 197, 94, 0.12);
       color: #16a34a;
       border-color: rgba(34, 197, 94, 0.3);
     }
-    html[data-theme="light"] .btn-setting-action.btn-export {
+    html[data-chu-de="light"] .nut-cai-dat-hanh-dong.nut-xuat {
       background: #ffffff;
-      border-color: var(--border);
+      border-color: var(--vien);
     }
-    html[data-theme="light"] .btn-setting-action.btn-import {
-      background: linear-gradient(135deg, #f27212 0%, #db2777 100%);
+    html[data-chu-de="light"] .nut-cai-dat-hanh-dong.nut-nhap {
+      background: var(--mau-nhan-gradient);
+      background-origin: border-box;
+      background-clip: border-box;
+      border-color: transparent;
       color: #ffffff;
+    }
+    html[data-chu-de="light"] .cai-dat-toast-tin-nhan.canh-bao {
+      background: rgba(161, 98, 7, 0.12);
+      border-color: rgba(161, 98, 7, 0.35);
+      color: var(--canh-bao);
+    }
+    html[data-chu-de="light"] .cai-dat-toast-tin-nhan.thong-tin {
+      background: rgba(37, 99, 235, 0.1);
+      border-color: rgba(37, 99, 235, 0.3);
+      color: #1d4ed8;
     }
 
     /* === Bản xem trước v0.4.2 === */
-    #tab-cai_dat {
+    #tab-cai-dat {
       position: relative;
       min-height: calc(100vh - 120px);
     }
 
-    .cai_dat-preview-overlay {
+    .cai-dat-xem-truoc-lop-phu {
       position: fixed;
       top: 0;
       left: 260px;
@@ -1420,34 +1472,34 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(15, 14, 23, 0.65);
+      background: rgba(0, 0, 0, 0.62);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .cai_dat-preview-overlay.fade-out {
+    .cai-dat-xem-truoc-lop-phu.mo-dan-ra {
       opacity: 0;
       visibility: hidden;
       pointer-events: none;
     }
 
-    html[data-theme="light"] .cai_dat-preview-overlay {
-      background: rgba(245, 243, 250, 0.7);
+    html[data-chu-de="light"] .cai-dat-xem-truoc-lop-phu {
+      background: rgba(241, 245, 249, 0.72);
     }
 
     /* Nút xem trước v0.4.2 */
-    .btn-unlock-preview {
+    .nut-mo-khoa-xem-truoc {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       padding: 14px 34px;
-      font-size: 15px;
+      font-size: var(--co-chu-tieu-de-phu);
       font-weight: 600;
-      color: var(--accent);
-      background: var(--surface2);
-      border: 1px solid var(--border);
+      color: var(--nhan-mau);
+      background: var(--be-mat-phu);
+      border: 1px solid var(--vien);
       border-radius: 10px;
       cursor: pointer;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
@@ -1455,46 +1507,46 @@
       letter-spacing: 0.2px;
     }
 
-    .btn-unlock-preview:hover {
-      background: rgba(232, 160, 69, 0.14);
-      border-color: var(--accent);
-      color: #fbbf24;
-      box-shadow: 0 6px 20px rgba(232, 160, 69, 0.28);
+    .nut-mo-khoa-xem-truoc:hover {
+      background: var(--mau-nhan-nen-nhe);
+      border-color: var(--mau-nhan-chinh);
+      color: var(--mau-nhan-chu);
+      box-shadow: 0 6px 20px var(--mau-nhan-bong);
       transform: translateY(-2px);
     }
 
-    .btn-unlock-preview:active {
+    .nut-mo-khoa-xem-truoc:active {
       transform: scale(0.98);
-      background: rgba(232, 160, 69, 0.22);
-      box-shadow: 0 2px 8px rgba(232, 160, 69, 0.2);
+      background: var(--mau-nhan-nen-nhe);
+      box-shadow: 0 2px 8px var(--mau-nhan-bong);
     }
 
-    html[data-theme="light"] .btn-unlock-preview {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      box-shadow: 0 4px 16px rgba(24, 21, 40, 0.08);
+    html[data-chu-de="light"] .nut-mo-khoa-xem-truoc {
+      background: var(--be-mat);
+      border: 1px solid var(--vien);
+      color: var(--nhan-mau);
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
     }
 
-    html[data-theme="light"] .btn-unlock-preview:hover {
-      background: #f5efe6;
-      border-color: var(--accent);
-      color: #9a3412;
-      box-shadow: 0 6px 18px rgba(201, 91, 12, 0.18);
+    html[data-chu-de="light"] .nut-mo-khoa-xem-truoc:hover {
+      background: var(--mau-nhan-nen-nhe);
+      border-color: var(--mau-nhan-chinh);
+      color: var(--mau-nhan-chu);
+      box-shadow: 0 6px 18px var(--mau-nhan-bong);
       transform: translateY(-2px);
     }
 
-    html[data-theme="light"] .btn-unlock-preview:active {
+    html[data-chu-de="light"] .nut-mo-khoa-xem-truoc:active {
       transform: scale(0.98);
-      background: #ffedd5;
+      background: var(--mau-nhan-nen-nhe);
     }
 
     /* Vùng nội dung làm mờ */
-    .cai_dat-content-wrap {
+    .cai-dat-noi-dung-boc {
       transition: filter 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .cai_dat-content-wrap.is-blurred {
+    .cai-dat-noi-dung-boc.dang-lam-mo {
       filter: blur(7px) saturate(0.85);
       opacity: 0.35;
       pointer-events: none;
@@ -1502,7 +1554,7 @@
     }
 
     /* Bảng cảnh báo bản mẫu */
-    .disclaimer-red-banner {
+    .luu-y-do-bang {
       background: rgba(239, 68, 68, 0.12);
       border: 1.5px solid rgba(239, 68, 68, 0.5);
       border-radius: 12px;
@@ -1515,109 +1567,129 @@
       box-shadow: 0 4px 20px rgba(239, 68, 68, 0.15);
     }
 
-    html[data-theme="light"] .disclaimer-red-banner {
+    html[data-chu-de="light"] .luu-y-do-bang {
       background: rgba(239, 68, 68, 0.08);
       border-color: rgba(239, 68, 68, 0.4);
       box-shadow: 0 4px 14px rgba(239, 68, 68, 0.08);
     }
 
-    .disclaimer-red-left {
+    .luu-y-do-trai {
       display: flex;
       align-items: center;
       gap: 14px;
       flex: 1;
     }
 
-    .disclaimer-red-icon {
+    .luu-y-do-icon {
       color: #ef4444;
       flex-shrink: 0;
     }
 
-    .disclaimer-red-title {
-      font-size: 16px;
+    .luu-y-do-tieu-de {
+      font-size: var(--co-chu-tieu-de-phu);
       font-weight: 700;
       color: #ef4444;
       line-height: 1.4;
       letter-spacing: 0.2px;
     }
 
-    .disclaimer-red-subtitle {
-      font-size: 12.5px;
-      color: var(--text-muted);
+    .luu-y-do-phu-de {
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban-da-tat-tieng);
       margin-top: 3px;
     }
 
-    html[data-theme="light"] .disclaimer-red-title {
+    html[data-chu-de="light"] .luu-y-do-tieu-de {
       color: #dc2626;
     }
 
-    html[data-theme="light"] .disclaimer-red-icon {
+    html[data-chu-de="light"] .luu-y-do-icon {
       color: #dc2626;
     }
 
-    .btn-relock-preview {
+    .nut-khoa-lai-xem-truoc {
       background: rgba(239, 68, 68, 0.15);
       border: 1px solid rgba(239, 68, 68, 0.4);
       color: #ef4444;
       padding: 6px 14px;
       border-radius: 8px;
-      font-size: 12px;
+      font-size: var(--co-chu-noi-dung);
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
       transition: all 0.2s;
     }
 
-    .btn-relock-preview:hover {
+    .nut-khoa-lai-xem-truoc:hover {
       background: rgba(239, 68, 68, 0.25);
       border-color: #ef4444;
       transform: translateY(-1px);
     }
 
-    html[data-theme="light"] .btn-relock-preview {
+    html[data-chu-de="light"] .nut-khoa-lai-xem-truoc {
       color: #dc2626;
       border-color: rgba(239, 68, 68, 0.4);
     }
 
     /* Trạng thái khóa */
-    .cai_dat-content-wrap input:disabled,
-    .cai_dat-content-wrap button:disabled,
-    .cai_dat-content-wrap .preset-dot:disabled {
+    .cai-dat-noi-dung-boc input:disabled,
+    .cai-dat-noi-dung-boc button:disabled,
+    .cai-dat-noi-dung-boc .mau-san-dau-cham:disabled {
       cursor: not-allowed !important;
       opacity: 0.55 !important;
     }
 
-    .cai_dat-content-wrap .toggle input:disabled + .toggle-slider {
+    .cai-dat-noi-dung-boc .cong-tac input:disabled + .cong-tac-thanh-truot {
       cursor: not-allowed !important;
       opacity: 0.55 !important;
     }
 
-    .cai_dat-content-wrap .domain-arrow-btn:disabled {
+    .cai-dat-noi-dung-boc .ten-mien-mui-ten-nut:disabled {
       cursor: not-allowed !important;
       opacity: 0.4 !important;
     }
 
-    .cai_dat-content-wrap .color-swatch-wrap.locked {
+    .cai-dat-noi-dung-boc .mau-o-mau-boc.da-khoa {
       cursor: not-allowed !important;
       opacity: 0.65;
     }
 
-    /* Viền nét đứt khi chọn bằng bàn phím */
-    button:focus-visible,
-    a:focus-visible,
+    /* Chặn viền focus mặc định khi nhấn chuột */
+    button:focus,
+    button:focus:not(:focus-visible),
+    a:focus,
+    a:focus:not(:focus-visible),
+    input:focus,
+    input:focus:not(:focus-visible),
+    textarea:focus,
+    textarea:focus:not(:focus-visible),
+    select:focus,
+    select:focus:not(:focus-visible),
+    [role="button"]:focus,
+    [role="button"]:focus:not(:focus-visible),
+    [tabindex]:focus,
+    [tabindex]:focus:not(:focus-visible),
     input:focus-visible,
     textarea:focus-visible,
     select:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
+      outline: none !important;
+    }
+
+    /* Viền nhấn nhẹ khi chọn bằng bàn phím */
+    button:focus-visible,
+    a:focus-visible,
+    [role="button"]:focus-visible,
+    [tabindex="0"]:focus-visible {
+      outline: none !important;
+      box-shadow: 0 0 0 2px var(--mau-nhan-vien);
     }
 
     /* Khung cấu hình HTML tên miền khác v0.4.2 */
     .khung-cau-hinh-ten-mien-khac {
       margin-top: 14px;
       padding: 14px;
-      background: var(--surface2);
-      border: 1px dashed var(--border);
+      background: var(--be-mat-phu);
+      border: 1px dashed var(--vien);
       border-radius: 10px;
       display: flex;
       flex-direction: column;
@@ -1625,9 +1697,9 @@
     }
 
     .tieu-de-khung-ten-mien-khac {
-      font-size: var(--fs-base);
+      font-size: var(--co-chu-noi-dung);
       font-weight: 600;
-      color: var(--text);
+      color: var(--van-ban);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1647,8 +1719,8 @@
     }
 
     .truong-bo-chon-html label {
-      font-size: var(--fs-sub);
-      color: var(--text-muted);
+      font-size: var(--co-chu-noi-dung);
+      color: var(--van-ban-da-tat-tieng);
       font-weight: 500;
     }
 
@@ -1658,10 +1730,10 @@
       box-sizing: border-box;
       padding: 8px 10px;
       border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: var(--fs-base);
+      border: 1px solid var(--vien);
+      background: var(--be-mat);
+      color: var(--van-ban);
+      font-size: var(--co-chu-noi-dung);
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
 
@@ -1670,22 +1742,59 @@
       resize: vertical;
     }
 
-    .cai_dat-content-wrap textarea:disabled {
+    .cai-dat-noi-dung-boc textarea:disabled {
       cursor: not-allowed !important;
       opacity: 0.55 !important;
+    }
+
+    /* Bảng 3 cột kiểm tra giọng Web Speech */
+    .bang-kiem-tra-giong {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: var(--co-chu-noi-dung);
+    }
+
+    .bang-kiem-tra-giong th,
+    .bang-kiem-tra-giong td {
+      padding: 7px 12px;
+      text-align: left;
+      border-bottom: 1px dashed var(--vien);
+    }
+
+    .bang-kiem-tra-giong th {
+      color: var(--nhan-mau);
+      font-weight: 700;
+      font-size: var(--co-chu-noi-dung);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      border-bottom: 1px solid var(--vien);
+    }
+
+    .bang-kiem-tra-giong tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Danh sách hàng hạn mức API */
+    .khung-han-muc-api {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 16px;
+      line-height: 1.55;
     }
   </style>
 </head>
 
 <body>
 
-  <aside class="sidebar">
-    <div class="sidebar-header">
+  <aside class="thanh-ben">
+    <div class="thanh-ben-dau-trang">
       <h1>Đọc Truyện Cho <span>Sáng Tác Việt</span></h1>
     </div>
 
-    <nav class="sidebar-nav">
-      <button class="nav-item active" data-tab="cai_dat">
+    <nav class="thanh-ben-dieu-huong">
+      <button class="dieu-huong-muc hoat-dong" data-tab="cai_dat">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
           stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="3"></circle>
@@ -1693,7 +1802,7 @@
         </svg>
         Cài đặt
       </button>
-      <button class="nav-item" data-tab="huong_dan">
+      <button class="dieu-huong-muc" data-tab="huong_dan">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="-1.2 -1.2 18.4 18.4" fill="none">
           <path fill-rule="evenodd" clip-rule="evenodd" transform="matrix(0 1 1 0 0 0)"
             d="M10.5 9C12.9853 9 15 6.98528 15 4.5C15 2.01472 12.9853 0 10.5 0C8.01475 0 6.00003 2.01472 6.00003 4.5C6.00003 5.38054 6.25294 6.20201 6.69008 6.89574L0.585815 13L3.58292 15.9971L4.99714 14.5829L3.41424 13L5.00003 11.4142L6.58292 12.9971L7.99714 11.5829L6.41424 10L8.10429 8.30995C8.79801 8.74709 9.61949 9 10.5 9ZM10.5 7C11.8807 7 13 5.88071 13 4.5C13 3.11929 11.8807 2 10.5 2C9.11932 2 8.00003 3.11929 8.00003 4.5C8.00003 5.88071 9.11932 7 10.5 7Z"
@@ -1701,7 +1810,7 @@
         </svg>
         Hướng dẫn lấy API
       </button>
-      <button class="nav-item" data-tab="info">
+      <button class="dieu-huong-muc" data-tab="info">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
           stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="10" />
@@ -1712,8 +1821,8 @@
       </button>
     </nav>
 
-    <div class="sidebar-footer" style="display: flex; gap: 8px; align-items: center;">
-      <a href="https://spaceherovn.github.io/DocTruyenSangTacViet/" target="_blank" class="github-link" style="flex: 1;">
+    <div class="thanh-ben-chan-trang" style="display: flex; gap: 8px; align-items: center;">
+      <a href="https://spaceherovn.github.io/DocTruyenSangTacViet/" target="_blank" class="lien-ket-ma-nguon" style="flex: 1;">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
           stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path
@@ -1722,97 +1831,97 @@
         </svg>
         Trang dự án
       </a>
-      <button id="btn-toggle-theme" class="theme-toggle-btn" title="Chuyển đổi giao diện Sáng / Tối" aria-label="Chuyển đổi giao diện Sáng hoặc Tối">
-        <svg id="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-        <svg id="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-        <span class="theme-recommend-badge" title="Khuyên dùng (Recommended)">R</span>
+      <button id="nut-cong-tac-chu-de" class="chu-de-cong-tac-nut" title="Chuyển đổi giao diện sáng / tối" aria-label="Chuyển đổi giao diện sáng hoặc tối">
+        <svg id="chu-de-icon-mat-troi" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bieu-tuong-net bieu-tuong-mat-troi"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <svg id="chu-de-icon-mat-trang" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bieu-tuong-net bieu-tuong-mat-trang"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <span class="chu-de-khuyen-dung-huy-hieu" title="Khuyên dùng (Recommended)">R</span>
       </button>
     </div>
   </aside>
 
-  <main class="main-content">
-    <div class="content-container">
+  <main class="chinh-noi-dung">
+    <div class="noi-dung-khung-chua">
 
       <!-- Tab cài đặt -->
-      <section id="tab-cai_dat" class="content-section active">
+      <section id="tab-cai-dat" class="noi-dung-phan hoat-dong">
         <!-- Nội dung cài đặt -->
-        <div id="cai_dat-content-wrap" class="cai_dat-content-wrap is-blurred">
+        <div id="cai-dat-noi-dung-boc" class="cai-dat-noi-dung-boc dang-lam-mo">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
             <div>
-              <h2 class="page-title" style="margin-bottom: 6px;">Cài đặt tiện ích</h2>
-              <div class="page-desc" style="margin-bottom: 0; padding-bottom: 0; border-bottom: none;">Tùy biến các tham số hoạt động, giao diện đọc truyện và tính năng tự động hóa.</div>
+              <h2 class="trang-tieu-de" style="margin-bottom: 6px;">Cài đặt tiện ích</h2>
+              <div class="trang-mo-ta" style="margin-bottom: 0; padding-bottom: 0; border-bottom: none;">Tùy biến các tham số hoạt động, giao diện đọc truyện và tính năng tự động hóa.</div>
             </div>
-            <span class="badge recommend" style="white-space: nowrap; font-size: 11px;">Bản xem trước v0.4.2</span>
+            <span class="huy-hieu khuyen-dung" style="white-space: nowrap; font-size: var(--co-chu-phu);">Bản xem trước v0.4.2</span>
           </div>
 
           <!-- Cảnh báo bản mẫu -->
-          <div class="disclaimer-red-banner">
-            <div class="disclaimer-red-left">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" class="disclaimer-red-icon">
+          <div class="luu-y-do-bang">
+            <div class="luu-y-do-trai">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" class="luu-y-do-icon">
                 <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path>
                 <line x1="12" y1="9" x2="12" y2="13"></line>
                 <line x1="12" y1="17" x2="12.01" y2="17"></line>
               </svg>
               <div>
-                <div class="disclaimer-red-title">Các tính năng bên dưới có thể sẽ bị xóa hoặc thêm. Đây chỉ là bản mẫu.</div>
-                <div class="disclaimer-red-subtitle">Toàn bộ cài đặt bên dưới tạm thời bị khóa để chuẩn bị cho bản phát hành chính thức <strong>v0.4.2</strong>.</div>
+                <div class="luu-y-do-tieu-de">Các tính năng bên dưới có thể sẽ bị xóa hoặc thêm. Đây chỉ là bản mẫu.</div>
+                <div class="luu-y-do-phu-de">Toàn bộ cài đặt bên dưới tạm thời bị khóa để chuẩn bị cho bản phát hành chính thức <strong>v0.4.2</strong>.</div>
               </div>
             </div>
-            <button type="button" id="btn-relock-preview" class="btn-relock-preview" title="Khóa mờ lại trang">Khóa lại</button>
+            <button type="button" id="nut-khoa-lai-xem-truoc" class="nut-khoa-lai-xem-truoc" title="Khóa mờ lại trang">Khóa lại</button>
           </div>
 
           <!-- === Tên miền truy cập mặc định === -->
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">1. Tên miền truy cập mặc định</div>
-              <span class="badge info">Nút nhanh STV</span>
+          <div class="the">
+            <div class="the-dau-trang">
+              <div class="the-tieu-de">1. Tên miền truy cập mặc định</div>
+              <span class="huy-hieu thong-tin">Nút nhanh STV</span>
             </div>
-            <div class="card-desc">
+            <div class="the-mo-ta">
               Chọn hoặc nhập tên miền SangTacViet được ưu tiên khi bạn bấm nút mở trang nhanh trên thanh điều khiển.
             </div>
             
-            <div class="setting-row-box">
-              <label for="domain-input" class="setting-field-label">Tên miền đích:</label>
-              <div class="domain-combo-wrap" id="domain-combo-wrap">
-                <div class="domain-input-box">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="domain-input-icon">
+            <div class="cai-dat-hang-hop">
+              <label for="ten-mien-nhap-lieu" class="cai-dat-truong-nhan">Tên miền đích:</label>
+              <div class="ten-mien-ket-hop-boc" id="ten-mien-ket-hop-boc">
+                <div class="ten-mien-nhap-lieu-hop">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ten-mien-nhap-lieu-icon">
                     <circle cx="12" cy="12" r="10"></circle>
                     <line x1="2" y1="12" x2="22" y2="12"></line>
                     <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
                   </svg>
-                  <input type="text" id="domain-input" class="domain-text-input" placeholder="Gõ để tìm hoặc nhập tên miền..." value="sangtacviet.com" autocomplete="off" aria-label="Tên miền đích mặc định" disabled readonly>
-                  <button type="button" id="domain-dropdown-trigger" class="domain-arrow-btn" title="Danh sách gợi ý" aria-label="Mở danh sách tên miền" disabled>
+                  <input type="text" id="ten-mien-nhap-lieu" class="ten-mien-van-ban-nhap-lieu" placeholder="Gõ để tìm hoặc nhập tên miền..." value="sangtacviet.com" autocomplete="off" aria-label="Tên miền đích mặc định" disabled readonly>
+                  <button type="button" id="ten-mien-danh-sach-tha-kich-hoat" class="ten-mien-mui-ten-nut" title="Danh sách gợi ý" aria-label="Mở danh sách tên miền" disabled>
                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="6 9 12 15 18 9"></polyline>
                     </svg>
                   </button>
                 </div>
-                <div id="domain-options-menu" class="domain-options-menu">
-                  <div class="domain-group-title">1. Sáng Tác Việt (Chính thức v0.4.1)</div>
-                  <div class="domain-opt-item selected" data-value="sangtacviet.com">
+                <div id="ten-mien-tuy-chon-trinh-don" class="ten-mien-tuy-chon-trinh-don">
+                  <div class="ten-mien-nhom-tieu-de">1. Sáng Tác Việt (chính thức v0.4.1)</div>
+                  <div class="ten-mien-tuy-chon-muc da-chon" data-gia-tri-muc="sangtacviet.com">
                     <div style="display: flex; align-items: center; gap: 8px;">
-                      <span class="domain-badge-r" title="Khuyên dùng / Đã xác thực (Recommended)">R</span>
-                      <span class="domain-opt-name">sangtacviet.com</span>
+                      <span class="ten-mien-huy-hieu-doc" title="Khuyên dùng / Đã xác thực (Recommended)">R</span>
+                      <span class="ten-mien-tuy-chon-ten">sangtacviet.com</span>
                     </div>
-                    <span class="domain-opt-tag tag-verified">Chính thức</span>
+                    <span class="ten-mien-tuy-chon-the the-da-xac-minh">Chính thức</span>
                   </div>
 
-                  <div class="domain-group-title" style="margin-top: 6px; border-top: 1px dashed var(--border); padding-top: 8px;">2. TruyenFull (Hỗ trợ sơ bộ v0.4.2)</div>
-                  <div class="domain-opt-item" data-value="truyenfull.live">
+                  <div class="ten-mien-nhom-tieu-de" style="margin-top: 6px; border-top: 1px dashed var(--vien); padding-top: 8px;">2. TruyenFull (hỗ trợ sơ bộ v0.4.2)</div>
+                  <div class="ten-mien-tuy-chon-muc" data-gia-tri-muc="truyenfull.live">
                     <div style="display: flex; align-items: center; gap: 8px;">
-                      <span class="domain-badge-u" title="Sườn hỗ trợ bản v0.4.2">v0.4.2</span>
-                      <span class="domain-opt-name">truyenfull.live</span>
+                      <span class="ten-mien-huy-hieu-u" title="Sườn hỗ trợ bản v0.4.2">v0.4.2</span>
+                      <span class="ten-mien-tuy-chon-ten">truyenfull.live</span>
                     </div>
-                    <span class="domain-opt-tag">Xem trước</span>
+                    <span class="ten-mien-tuy-chon-the">Xem trước</span>
                   </div>
 
-                  <div class="domain-group-title" style="margin-top: 6px; border-top: 1px dashed var(--border); padding-top: 8px;">3. Trang web khác (Tùy chỉnh HTML v0.4.2)</div>
-                  <div class="domain-opt-item" data-value="khac">
+                  <div class="ten-mien-nhom-tieu-de" style="margin-top: 6px; border-top: 1px dashed var(--vien); padding-top: 8px;">3. Trang web khác (tùy chỉnh HTML v0.4.2)</div>
+                  <div class="ten-mien-tuy-chon-muc" data-gia-tri-muc="khac">
                     <div style="display: flex; align-items: center; gap: 8px;">
-                      <span class="domain-badge-u" title="Cấu hình selector HTML riêng cho từng trang">#</span>
-                      <span class="domain-opt-name">khac</span>
+                      <span class="ten-mien-huy-hieu-u" title="Cấu hình selector HTML riêng cho từng trang">#</span>
+                      <span class="ten-mien-tuy-chon-ten">khac</span>
                     </div>
-                    <span class="domain-opt-tag">Nhúng HTML</span>
+                    <span class="ten-mien-tuy-chon-the">Nhúng HTML</span>
                   </div>
                 </div>
               </div>
@@ -1820,8 +1929,8 @@
               <!-- Khung cấu hình HTML tên miền khác v0.4.2 -->
               <div id="khung-cau-hinh-ten-mien-khac" class="khung-cau-hinh-ten-mien-khac" style="display: none;">
                 <div class="tieu-de-khung-ten-mien-khac">
-                  <span id="tieu-de-cau-hinh-ten-mien-khac">Cấu hình bóc tách HTML (Sườn v0.4.2)</span>
-                  <span class="badge info">Chỉ lưu cục bộ</span>
+                  <span id="tieu-de-cau-hinh-ten-mien-khac">Cấu hình bóc tách HTML (sườn v0.4.2)</span>
+                  <span class="huy-hieu thong-tin">Chỉ lưu cục bộ</span>
                 </div>
                 <div class="truong-bo-chon-html">
                   <label for="o-url-ten-mien-khac">Tên miền trang web khác (ví dụ: truyenmoi.example):</label>
@@ -1829,19 +1938,19 @@
                 </div>
                 <div class="luoi-bo-chon-ten-mien">
                   <div class="truong-bo-chon-html">
-                    <label for="bo-chon-html-ten-truyen">Bộ chọn Tên truyện:</label>
+                    <label for="bo-chon-html-ten-truyen">Bộ chọn tên truyện:</label>
                     <input type="text" id="bo-chon-html-ten-truyen" class="o-nhap-bo-chon-html" placeholder="h3.title, #booknameholder" aria-label="Bộ chọn tên truyện" disabled>
                   </div>
                   <div class="truong-bo-chon-html">
-                    <label for="bo-chon-html-ten-chuong">Bộ chọn Tên chương:</label>
+                    <label for="bo-chon-html-ten-chuong">Bộ chọn tên chương:</label>
                     <input type="text" id="bo-chon-html-ten-chuong" class="o-nhap-bo-chon-html" placeholder="a.chapter-title, #chapnameholder" aria-label="Bộ chọn tên chương" disabled>
                   </div>
                   <div class="truong-bo-chon-html">
-                    <label for="bo-chon-html-noi-dung">Bộ chọn Nội dung chương:</label>
-                    <input type="text" id="bo-chon-html-noi-dung" class="o-nhap-bo-chon-html" placeholder="#chapter-c, #content-container" aria-label="Bộ chọn nội dung chương" disabled>
+                    <label for="bo-chon-html-noi-dung">Bộ chọn nội dung chương:</label>
+                    <input type="text" id="bo-chon-html-noi-dung" class="o-nhap-bo-chon-html" placeholder="#chapter-c, #noi-dung-khung-chua" aria-label="Bộ chọn nội dung chương" disabled>
                   </div>
                   <div class="truong-bo-chon-html">
-                    <label for="bo-chon-html-dieu-huong">Bộ chọn Chuyển chương (Trước / Sau):</label>
+                    <label for="bo-chon-html-dieu-huong">Bộ chọn chuyển chương (trước / sau):</label>
                     <input type="text" id="bo-chon-html-dieu-huong" class="o-nhap-bo-chon-html" placeholder="#prev_chap, #next_chap" aria-label="Bộ chọn nút chuyển chương" disabled>
                   </div>
                 </div>
@@ -1851,126 +1960,126 @@
                 </div>
               </div>
 
-              <div class="field-hint">Bản v0.4.1 hỗ trợ chính thức sangtacviet.com; mục truyenfull.live và khac là sườn cấu hình HTML chuẩn bị cho bản v0.4.2.</div>
+              <div class="truong-goi-y">Bản v0.4.1 hỗ trợ chính thức sangtacviet.com; mục truyenfull.live và khac là sườn cấu hình HTML chuẩn bị cho bản v0.4.2.</div>
             </div>
           </div>
 
           <!-- === Tự động hóa khi đọc === -->
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">2. Tự động hóa & trải nghiệm đọc</div>
+          <div class="the">
+            <div class="the-dau-trang">
+              <div class="the-tieu-de">2. Tự động hóa & trải nghiệm đọc</div>
             </div>
-            <div class="card-desc">Thiết lập các hành vi tự động khi đọc truyện dài chương để thao tác tiện lợi hơn.</div>
+            <div class="the-mo-ta">Thiết lập các hành vi tự động khi đọc truyện dài chương để thao tác tiện lợi hơn.</div>
 
-            <div class="setting-list">
+            <div class="cai-dat-danh-sach">
               <!-- Cuộn trang -->
-              <div class="setting-item">
-                <div class="setting-info">
-                  <div class="setting-name">Tự động cuộn trang</div>
-                  <div class="setting-subtext">Tự động cuộn mượt xuống phía dưới trang theo tiến độ từng đoạn đọc hoặc khi đọc hết nội dung hiển thị.</div>
+              <div class="cai-dat-muc">
+                <div class="cai-dat-thong-tin">
+                  <div class="cai-dat-ten">Tự động cuộn trang</div>
+                  <div class="cai-dat-chu-phu">Tự động cuộn mượt xuống phía dưới trang theo tiến độ từng đoạn đọc hoặc khi đọc hết nội dung hiển thị.</div>
                 </div>
-                <label class="toggle">
-                  <input type="checkbox" id="setting-auto-scroll" aria-label="Bật tự động cuộn trang" checked disabled>
-                  <span class="toggle-slider"></span>
+                <label class="cong-tac">
+                  <input type="checkbox" id="cai-dat-tu-dong-cuon" aria-label="Bật tự động cuộn trang" checked disabled>
+                  <span class="cong-tac-thanh-truot"></span>
                 </label>
               </div>
 
               <!-- Vượt captcha -->
-              <div class="setting-item">
-                <div class="setting-info">
-                  <div class="setting-name">Tự động vượt captcha</div>
-                  <div class="setting-subtext">Tự động giải hoặc nhắc nhở mã xác thực trên SangTacViet để tránh bị ngắt quãng luồng đọc audio.</div>
+              <div class="cai-dat-muc">
+                <div class="cai-dat-thong-tin">
+                  <div class="cai-dat-ten">Tự động vượt captcha</div>
+                  <div class="cai-dat-chu-phu">Tự động giải hoặc nhắc nhở mã xác thực trên SangTacViet để tránh bị ngắt quãng luồng đọc audio.</div>
                 </div>
-                <label class="toggle">
-                  <input type="checkbox" id="setting-auto-captcha" aria-label="Bật tự động vượt captcha" disabled>
-                  <span class="toggle-slider"></span>
+                <label class="cong-tac">
+                  <input type="checkbox" id="cai-dat-tu-dong-xac-thuc" aria-label="Bật tự động vượt captcha" disabled>
+                  <span class="cong-tac-thanh-truot"></span>
                 </label>
               </div>
             </div>
           </div>
 
           <!-- === Tùy biến màu sắc đoạn đọc === -->
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">3. Tùy biến màu sắc đọc truyện</div>
+          <div class="the">
+            <div class="the-dau-trang">
+              <div class="the-tieu-de">3. Tùy biến màu sắc đọc truyện</div>
             </div>
-            <div class="card-desc">Cá nhân hóa màu chữ và nền tô sáng của câu văn hoặc đoạn văn hiện tại đang được phát âm thanh.</div>
+            <div class="the-mo-ta">Cá nhân hóa màu chữ và nền tô sáng của câu văn hoặc đoạn văn hiện tại đang được phát âm thanh.</div>
 
-            <div class="color-setting-grid">
+            <div class="mau-cai-dat-luoi">
               <!-- Màu chữ -->
-              <div class="color-card">
-                <div class="color-card-title">Màu chữ khi đang đọc</div>
-                <div class="color-picker-row">
-                  <div class="color-swatch-wrap locked" id="swatch-text-wrap">
-                    <input type="color" id="setting-text-color" value="#e8a045" class="native-color-picker" aria-label="Chọn màu chữ khi đang đọc" disabled>
+              <div class="mau-the">
+                <div class="mau-the-tieu-de">Màu chữ khi đang đọc</div>
+                <div class="mau-bo-chon-hang">
+                  <div class="mau-o-mau-boc da-khoa" id="o-mau-van-ban-boc">
+                    <input type="color" id="cai-dat-van-ban-mau" value="#e8a045" class="goc-mau-bo-chon" aria-label="Chọn màu chữ khi đang đọc" disabled>
                   </div>
-                  <input type="text" id="setting-text-color-hex" value="#e8a045" class="color-hex-input" maxlength="7" aria-label="Mã màu hex của chữ" disabled readonly>
+                  <input type="text" id="cai-dat-van-ban-mau-hex" value="#e8a045" class="mau-hex-nhap-lieu" maxlength="7" aria-label="Mã màu hex của chữ" disabled readonly>
                 </div>
-                <div class="color-presets" id="text-color-presets">
-                  <button type="button" class="preset-dot active" style="background: #e8a045;" data-color="#e8a045" title="Cam vàng STV" disabled></button>
-                  <button type="button" class="preset-dot" style="background: #4caf86;" data-color="#4caf86" title="Xanh lục" disabled></button>
-                  <button type="button" class="preset-dot" style="background: #38bdf8;" data-color="#38bdf8" title="Xanh biển" disabled></button>
-                  <button type="button" class="preset-dot" style="background: #c45c8a;" data-color="#c45c8a" title="Hồng tím" disabled></button>
-                  <button type="button" class="preset-dot" style="background: #ffffff;" data-color="#ffffff" title="Trắng" disabled></button>
+                <div class="mau-cac-mau-san" id="van-ban-mau-cac-mau-san">
+                  <button type="button" class="mau-san-dau-cham hoat-dong" style="background: #e8a045;" data-mau="#e8a045" title="Cam vàng STV" disabled></button>
+                  <button type="button" class="mau-san-dau-cham" style="background: #4caf86;" data-mau="#4caf86" title="Xanh lục" disabled></button>
+                  <button type="button" class="mau-san-dau-cham" style="background: #38bdf8;" data-mau="#38bdf8" title="Xanh biển" disabled></button>
+                  <button type="button" class="mau-san-dau-cham" style="background: #c45c8a;" data-mau="#c45c8a" title="Hồng tím" disabled></button>
+                  <button type="button" class="mau-san-dau-cham" style="background: #ffffff;" data-mau="#ffffff" title="Trắng" disabled></button>
                 </div>
               </div>
 
               <!-- Nền màu chữ -->
-              <div class="color-card">
-                <div class="color-card-title">Nền màu chữ khi đang đọc</div>
-                <div class="color-picker-row">
-                  <div class="color-swatch-wrap locked" id="swatch-bg-wrap">
-                    <input type="color" id="setting-bg-color" value="#e8a045" class="native-color-picker" aria-label="Chọn màu nền khi đang đọc" disabled>
+              <div class="mau-the">
+                <div class="mau-the-tieu-de">Nền màu chữ khi đang đọc</div>
+                <div class="mau-bo-chon-hang">
+                  <div class="mau-o-mau-boc da-khoa" id="o-mau-nen-boc">
+                    <input type="color" id="cai-dat-nen-mau" value="#e8a045" class="goc-mau-bo-chon" aria-label="Chọn màu nền khi đang đọc" disabled>
                   </div>
-                  <input type="text" id="setting-bg-color-hex" value="#e8a045" class="color-hex-input" maxlength="7" aria-label="Mã màu hex của nền" disabled readonly>
-                  <div class="opacity-control" title="Độ mờ nền">
-                    <span id="bg-opacity-label">15%</span>
-                    <input type="range" id="setting-bg-opacity" min="5" max="100" value="15" step="5" class="opacity-slider" aria-label="Độ mờ nền tô sáng" disabled>
+                  <input type="text" id="cai-dat-nen-mau-hex" value="#e8a045" class="mau-hex-nhap-lieu" maxlength="7" aria-label="Mã màu hex của nền" disabled readonly>
+                  <div class="do-mo-dieu-khien" title="Độ mờ nền">
+                    <span id="nen-do-mo-nhan">15%</span>
+                    <input type="range" id="cai-dat-nen-do-mo" min="5" max="100" value="15" step="5" class="do-mo-thanh-truot" aria-label="Độ mờ nền tô sáng" disabled>
                   </div>
                 </div>
-                <div class="color-presets" id="bg-color-presets">
-                  <button type="button" class="preset-dot active" style="background: rgba(232, 160, 69, 0.6);" data-color="#e8a045" title="Cam vàng" disabled></button>
-                  <button type="button" class="preset-dot" style="background: rgba(76, 175, 134, 0.6);" data-color="#4caf86" title="Xanh lục" disabled></button>
-                  <button type="button" class="preset-dot" style="background: rgba(56, 189, 248, 0.6);" data-color="#38bdf8" title="Xanh biển" disabled></button>
-                  <button type="button" class="preset-dot" style="background: rgba(196, 92, 138, 0.6);" data-color="#c45c8a" title="Hồng tím" disabled></button>
-                  <button type="button" class="preset-dot" style="background: rgba(120, 120, 120, 0.6);" data-color="#787878" title="Xám" disabled></button>
+                <div class="mau-cac-mau-san" id="nen-mau-cac-mau-san">
+                  <button type="button" class="mau-san-dau-cham hoat-dong" style="background: rgba(232, 160, 69, 0.6);" data-mau="#e8a045" title="Cam vàng" disabled></button>
+                  <button type="button" class="mau-san-dau-cham" style="background: rgba(76, 175, 134, 0.6);" data-mau="#4caf86" title="Xanh lục" disabled></button>
+                  <button type="button" class="mau-san-dau-cham" style="background: rgba(56, 189, 248, 0.6);" data-mau="#38bdf8" title="Xanh biển" disabled></button>
+                  <button type="button" class="mau-san-dau-cham" style="background: rgba(196, 92, 138, 0.6);" data-mau="#c45c8a" title="Hồng tím" disabled></button>
+                  <button type="button" class="mau-san-dau-cham" style="background: rgba(120, 120, 120, 0.6);" data-mau="#787878" title="Xám" disabled></button>
                 </div>
               </div>
             </div>
 
             <!-- Khung xem trước -->
-            <div class="preview-box-wrap">
-              <div class="preview-header">
-                <span class="preview-title">Xem trước văn bản trên trang truyện</span>
-                <button type="button" id="btn-reset-preview" class="btn-reset-preview" disabled>Đặt lại màu chuẩn</button>
+            <div class="xem-truoc-hop-boc">
+              <div class="xem-truoc-dau-trang">
+                <span class="xem-truoc-tieu-de">Xem trước văn bản trên trang truyện</span>
+                <button type="button" id="nut-dat-lai-xem-truoc" class="nut-dat-lai-xem-truoc" disabled>Đặt lại màu chuẩn</button>
               </div>
-              <div class="reading-preview-content">
-                <span class="preview-dim">Chương 108: Phong vân tái khởi. </span>
-                <span id="preview-active-sentence" class="preview-highlight-text">Đây là câu văn mẫu đang được hệ thống phát âm thanh bằng TTS Engine.</span>
-                <span class="preview-dim"> Tiện ích sẽ liên tục đồng bộ câu đọc tiếp theo một cách mượt mà và trực quan nhất.</span>
+              <div class="dang-doc-xem-truoc-noi-dung">
+                <span class="xem-truoc-dim">Chương 108: Phong vân tái khởi. </span>
+                <span id="xem-truoc-hoat-dong-cau" class="xem-truoc-noi-bat-van-ban">Đây là câu văn mẫu đang được hệ thống phát âm thanh bằng TTS Engine.</span>
+                <span class="xem-truoc-dim"> Tiện ích sẽ liên tục đồng bộ câu đọc tiếp theo một cách mượt mà và trực quan nhất.</span>
               </div>
             </div>
           </div>
 
           <!-- === Sao lưu và đồng bộ dữ liệu === -->
-          <div class="card">
-            <div class="card-header">
-              <div class="card-title">4. Sao lưu & đồng bộ dữ liệu</div>
-              <span class="badge info">Đồng bộ toàn bộ tiện ích</span>
+          <div class="the">
+            <div class="the-dau-trang">
+              <div class="the-tieu-de">4. Sao lưu & đồng bộ dữ liệu</div>
+              <span class="huy-hieu thong-tin">Đồng bộ toàn bộ tiện ích</span>
             </div>
-            <div class="card-desc">
+            <div class="the-mo-ta">
               <div style="margin-bottom: 8px;">Sao lưu toàn bộ dữ liệu của tiện ích, bao gồm:</div>
-              <ul style="margin: 0 0 12px 20px; padding: 0; line-height: 1.8; color: var(--text);">
+              <ul style="margin: 0 0 12px 20px; padding: 0; line-height: 1.8; color: var(--van-ban);">
                 <li>Danh sách truyện đã lưu</li>
                 <li>Từ điển phát âm tùy chỉnh</li>
                 <li>Cài đặt tiện ích</li>
                 <li>Màu sắc đọc truyện</li>
               </ul>
-              <div style="font-size: 13.5px; color: var(--text-muted);">Tệp sao lưu dùng chung và đồng bộ hoàn toàn với mục sao lưu trên cửa sổ điều khiển popup.</div>
+              <div style="font-size: var(--co-chu-co-ban); color: var(--van-ban-da-tat-tieng);">Tệp sao lưu dùng chung và đồng bộ hoàn toàn với mục sao lưu trên cửa sổ điều khiển popup.</div>
             </div>
 
-            <div class="backup-actions-row">
-              <button type="button" id="btn-export-settings" class="btn-setting-action btn-export" title="Xuất toàn bộ dữ liệu dự phòng dạng JSON" disabled>
+            <div class="sao-luu-hanh-dong-hang">
+              <button type="button" id="nut-xuat-cai-dat" class="nut-cai-dat-hanh-dong nut-xuat" title="Xuất toàn bộ dữ liệu dự phòng dạng JSON" disabled>
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                   <polyline points="7 10 12 15 17 10"></polyline>
@@ -1979,7 +2088,7 @@
                 Xuất dữ liệu (.json)
               </button>
 
-              <button type="button" id="btn-import-settings" class="btn-setting-action btn-import" title="Nhập và phục hồi dữ liệu từ file sao lưu" disabled>
+              <button type="button" id="nut-nhap-cai-dat" class="nut-cai-dat-hanh-dong nut-nhap" title="Nhập và phục hồi dữ liệu từ file sao lưu" disabled>
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                   <polyline points="17 8 12 3 7 8"></polyline>
@@ -1987,15 +2096,15 @@
                 </svg>
                 Nhập dữ liệu
               </button>
-              <input type="file" id="input-import-settings-file" accept=".json" disabled style="display: none;">
+              <input type="file" id="nhap-lieu-nhap-cai-dat-tep" accept=".json" disabled style="display: none;">
             </div>
-            <div id="settings-toast-msg" class="settings-toast-msg" style="display: none;"></div>
+            <div id="cai-dat-toast-tin-nhan" class="cai-dat-toast-tin-nhan" style="display: none;"></div>
           </div>
         </div>
       </section>
 
-      <!-- === Tab hướng dẫn lấy API và phân loại nhà cung cấp === -->
-      <section id="tab-huong_dan" class="content-section">
+      <!-- === Tab hướng dẫn lấy API TTS === -->
+      <section id="tab-huong-dan" class="noi-dung-phan">
         <svg aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;">
           <defs>
             <symbol id="sao-day" viewBox="0 0 24 24">
@@ -2010,156 +2119,171 @@
             </symbol>
           </defs>
         </svg>
-        <h2 class="page-title">Cấu hình API giọng đọc cao cấp</h2>
-        <div class="page-desc">Tiện ích tích hợp sẵn <strong>Web Speech API</strong> (không giới hạn, miễn phí mặc định) làm cốt lõi; ngoài ra bạn có thể gắn thêm API Key từ các hãng công nghệ hoặc máy chủ cá nhân để có thêm lựa chọn giọng đọc tự nhiên.</div>
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 35px; padding-bottom: 20px; border-bottom: 1px solid var(--vien);">
+          <div>
+            <h2 class="trang-tieu-de">Cấu hình API giọng đọc cao cấp</h2>
+            <div class="trang-mo-ta" style="margin-bottom: 0; padding-bottom: 0; border-bottom: none;">Tiện ích tích hợp sẵn <strong>Web Speech API</strong> làm cốt lõi; ngoài ra bạn có thể gắn thêm API Key khác.</div>
+          </div>
+          <span class="huy-hieu thong-tin" style="white-space: nowrap; font-size: var(--co-chu-noi-dung); flex-shrink: 0;">Cập nhật: 18/11/2026</span>
+        </div>
 
-        <div class="alert canh-bao-sao">
-          <svg class="alert-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+        <div class="hop-canh-bao canh-bao-sao" style="align-items: center;">
+          <svg class="canh-bao-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="10" />
             <line x1="12" y1="16" x2="12" y2="12" />
             <line x1="12" y1="8" x2="12.01" y2="8" />
           </svg>
-          <div class="alert-content">
-            <strong>Cảnh báo: Xếp hạng sao dựa trên đánh giá chủ quan</strong>
-            <p>Số sao xếp hạng dưới đây (bao gồm cả mức <strong>6 sao</strong> đặc biệt dành cho Google Gemini TTS) được đánh giá dựa trên <strong>quan điểm chủ quan của tác giả</strong> về độ tiện lợi, mức miễn phí và chất lượng trải nghiệm cá nhân, nên có thể khác với trải nghiệm thực tế của từng người. Khuyến khích bạn ưu tiên thử <i>Web Speech API</i> có sẵn hoặc tự trải nghiệm để chọn nguồn phù hợp nhất.</p>
+          <div class="canh-bao-noi-dung">
+            <strong style="margin-bottom: 0;">Cảnh báo: Xếp hạng sao dựa trên đánh giá chủ quan của tác giả</strong>
           </div>
         </div>
 
-        <div class="alert">
-          <svg class="alert-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+        <div class="hop-canh-bao">
+          <svg class="canh-bao-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
             <line x1="12" y1="9" x2="12" y2="13" />
             <line x1="12" y1="17" x2="12.01" y2="17" />
           </svg>
-          <div class="alert-content">
+          <div class="canh-bao-noi-dung">
             <strong>Lưu ý về sự cố trong quá trình sử dụng</strong>
-            <p>Vì đây là dịch vụ miễn phí lấy từ bên thứ 3, đôi lúc hệ thống máy chủ của các nhà cung cấp hoặc Azure có thể bị quá tải (lỗi Request / Quota) hoặc do kết nối mạng kém khiến giọng đọc bị khựng, nhảy đoạn đọc.<br><br>Tiện ích đã có sẵn cơ chế tự động thử tải lại, nhưng nếu lỗi vẫn tiếp diễn, bạn chỉ cần <strong>tạm dừng khoảng 1 phút</strong> rồi bấm phát lại, hoặc chuyển tạm sang <i>Web Speech API</i> để đọc tiếp.<br><br>
-              <span class="chu-luu-y">Microsoft Azure TTS đã được kiểm thử thực tế hoạt động ổn định (Đã test OK). FPT.AI vẫn được giữ tương thích cho khóa cũ với endpoint v5 nhưng FPT.AI Console đã ngừng cung cấp dịch vụ cá nhân từ ngày 06/07/2026 nên các khóa Free hết hạn mức có thể trả HTTP 429. Google Gemini TTS, Zalo AI, VNPT SmartVoice, Cartesia AI, ElevenLabs, Fish Audio, Viettel AI, Google Cloud TTS, VieNeu-TTS và nguồn API tùy chỉnh cần thêm khóa hoặc máy chủ thực tế để kiểm thử tiếp.</span>
+            <p>Vì đây là dịch vụ miễn phí lấy từ bên thứ 3, đôi lúc hệ thống máy chủ của các nhà cung cấp có thể bị quá tải hoặc do kết nối mạng kém khiến giọng đọc bị khựng, nhảy đoạn đọc.<br><br>Tiện ích đã có sẵn cơ chế tự động thử tải lại, nhưng nếu lỗi vẫn tiếp diễn, bạn chỉ cần <strong>tạm dừng khoảng 1 phút</strong> rồi bấm phát lại, hoặc chuyển tạm sang <i>Web Speech API</i> để đọc tiếp.<br><br>
+              <span class="chu-luu-y">Lưu ý thêm: Các hãng cung cấp API bên thứ 3 đôi khi có thể thay đổi chính sách, điều khoản dịch vụ, giới hạn gói miễn phí hoặc ngừng cung cấp dịch vụ cá nhân (điển hình như FPT.AI Console đã ngừng dịch vụ cá nhân từ ngày 06/07/2026). Vì vậy, việc một API hôm qua dùng bình thường nhưng hôm nay bất ngờ báo lỗi là điều có thể xảy ra bất cứ lúc nào.</span>
             </p>
           </div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">Web Speech API của trình duyệt</div>
-            <span class="badge recommend">Có sẵn</span>
-            <span class="badge info">Không giới hạn</span>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">Web Speech API của trình duyệt</div>
+            <span class="huy-hieu khuyen-dung">Có sẵn</span>
+            <span class="huy-hieu thong-tin">Không giới hạn</span>
           </div>
-          <div class="card-desc">Tích hợp trực tiếp bên trong Microsoft Edge / Google Chrome, <strong>không cần tạo tài khoản hay API Key</strong> và không giới hạn số ký tự đọc mỗi ngày. Trên Edge, giọng tiếng Việt (Hoài My / Nam Minh Online) có sẵn chất lượng cao và đồng thời làm nguồn dự phòng tự động khi API ngoài gặp lỗi.</div>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API" target="_blank" class="link-text">MDN Web Speech API</a></div>
+          <div class="the-mo-ta">Tích hợp trực tiếp bên trong Microsoft Edge <strong>không cần tạo tài khoản hay API Key</strong> và không giới hạn số ký tự đọc mỗi ngày.</div>
+          <div id="trang-thai-giong-web" class="ghi-chu" style="margin-bottom: 12px;">Đang kiểm tra 3 giọng tiếng Việt trên trình duyệt...</div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API" target="_blank" class="lien-ket-van-ban">MDN Web Speech API</a></div>
         </div>
 
         <div class="nhom-huong-dan">
-          <div class="tieu-de-nhom">Nhóm 1: Gói Free (Không cần thẻ Visa)</div>
+          <div class="tieu-de-nhom">Nhóm 1: Gói Free (không cần thẻ)</div>
           <div class="mo-ta-nhom">Xếp theo số sao từ cao xuống thấp, sao bằng nhau xếp theo bảng chữ cái</div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">1. Google Gemini TTS</div>
-            <span class="the-sao dac-biet" title="6 sao (Đánh giá chủ quan đặc biệt)" aria-label="6 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg></span>
-            <span class="badge recommend">Khuyến khích nên dùng</span>
-            <span class="badge info">Chưa test key</span>
-          </div>
-          <div class="card-desc">Miễn phí hàng ngày (reset theo giới hạn RPM/RPD, không tính phí tháng với Gmail thường), chất giọng biểu cảm, ngắt nghỉ tự nhiên theo ngữ cảnh truyện (Model mặc định: <code>gemini-3.8-flash-lite-tts</code>).</div>
-          <ol class="steps-list">
-            <li>Truy cập <a href="https://aistudio.google.com/apikey" target="_blank" class="link-text">Google AI Studio</a> và đăng nhập bằng tài khoản Gmail cá nhân (không yêu cầu thẻ thanh toán).</li>
-            <li>Bấm nút <strong>Create API key</strong>, chọn hoặc tạo mới một dự án Google AI miễn phí rồi sao chép khóa vừa tạo.</li>
-            <li>Mở cửa sổ nổi <strong>Đọc Truyện Cho STV</strong> &gt; <strong>Nguồn giọng đọc</strong> &gt; <strong>+ Thêm Nguồn Đọc Mới</strong> &gt; chọn <strong>Google Gemini TTS</strong>, dán API Key (giữ Model <code>gemini-3.8-flash-lite-tts</code>) rồi bấm <strong>Thêm</strong>.</li>
-          </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://aistudio.google.com/docs/speech-generation" target="_blank" class="link-text">Google Gemini Speech Generation Docs</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">2. Zalo AI TTS</div>
-            <span class="the-sao" title="4/5 sao" aria-label="4 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg></span>
-            <span class="badge info">Chưa test key</span>
-          </div>
-          <div class="card-desc">Cung cấp gói miễn phí hàng tháng dành cho nhà phát triển, có đủ giọng Nam/Nữ 3 miền Bắc - Trung - Nam, độ trễ tốt tại Việt Nam.</div>
-          <ol class="steps-list">
-            <li>Truy cập <a href="https://developers.zalo.me/" target="_blank" class="link-text">Zalo Developers</a> (hoặc <a href="https://ai.zalo.solutions/" target="_blank" class="link-text">Zalo AI Solutions</a>) và đăng nhập tài khoản Zalo.</li>
-            <li>Tạo ứng dụng (App) hoặc dự án mới, bật API <strong>Text to Speech (Chuyển văn bản thành giọng nói)</strong> trong danh mục dịch vụ.</li>
-            <li>Vào phần quản lý khóa của ứng dụng để sao chép <strong>API Key</strong> (<code>apikey</code>), rồi chọn <strong>Zalo AI TTS</strong> trong <strong>+ Thêm Nguồn Đọc Mới</strong> để dán vào.</li>
-          </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://ai.zalo.solutions/docs/api/text-to-audio-converter" target="_blank" class="link-text">Tài liệu chính thức Zalo AI TTS (Text to Audio Converter)</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">3. VNPT SmartVoice</div>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">1. Cartesia AI</div>
             <span class="the-sao" title="3.5/5 sao" aria-label="3.5 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-nua" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg></span>
-            <span class="badge info">Chưa test key</span>
+            <span class="huy-hieu khuyen-dung kiem-thu-trang-thai">Đã test OK</span>
           </div>
-          <div class="card-desc">Cấp <strong>30.000 ký tự miễn phí/tháng</strong> cho giọng chuẩn 3 miền Việt Nam (tối đa 500 ký tự/lần gọi, phù hợp với cơ chế chia đoạn tự động của tiện ích). Yêu cầu tài khoản VNPT AI, không cần thẻ Visa.</div>
-          <ol class="steps-list">
-            <li>Đăng ký tài khoản tại <a href="https://smartvoice.vnpt.vn" target="_blank" class="link-text">VNPT SmartVoice</a> hoặc <a href="https://vnptai.io" target="_blank" class="link-text">VNPT AI Portal</a> bằng email hoặc số điện thoại Việt Nam.</li>
-            <li>Đăng ký sử dụng gói miễn phí dịch vụ <strong>Text to Speech (TTS)</strong> và tạo thông tin xác thực API.</li>
-            <li>Sao chép đủ 3 giá trị: <strong>Access Token</strong> (JWT), <strong>Token-id</strong> và <strong>Token-key</strong>, sau đó chọn <strong>VNPT SmartVoice</strong> trong <strong>+ Thêm Nguồn Đọc Mới</strong> để nhập cả 3 trường.</li>
+          <div class="the-mo-ta">Cấp <strong>20.000 credits/tháng</strong> (~20.000 ký tự), tốc độ phản hồi cực nhanh dưới 90ms với model <code>sonic-3.6</code> hỗ trợ mã ngôn ngữ tiếng Việt.</div>
+          <div class="ghi-chu khung-han-muc-api">
+            <div><strong>Định mức hàng tháng:</strong> <code>20.000 ký tự</code> (credits)</div>
+            <div><strong>Giới hạn phản hồi:</strong> Không giới hạn</div>
+            <div><strong>Luồng đồng thời:</strong> 2 luồng</div>
+          </div>
+          <ol class="cac-buoc-danh-sach">
+            <li>Truy cập <a href="https://play.cartesia.ai/" target="_blank" class="lien-ket-van-ban">Cartesia Playground</a> và đăng ký tài khoản miễn phí bằng email.</li>
+            <li>Truy cập <a href="https://play.cartesia.ai/keys" target="_blank" class="lien-ket-van-ban">API Keys</a> và chọn tạo API Key ở mục <strong>Standard</strong>.</li>
+            <li>Sao chép <strong>API Key</strong> vừa tạo.</li>
+            <li>Mở cửa sổ nổi <strong>Đọc Truyện Cho STV</strong> &gt; <strong>Nguồn giọng đọc</strong> &gt; <strong>+ Thêm nguồn đọc mới</strong> &gt; chọn <strong>Cartesia AI</strong>, dán API Key rồi nhấn <strong>Thêm</strong>.</li>
           </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://smartvoice.vnpt.vn/documents/api" target="_blank" class="link-text">Tài liệu API chính thức VNPT SmartVoice</a></div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://docs.cartesia.ai/api-reference/tts/bytes" target="_blank" class="lien-ket-van-ban">Cartesia TTS API Documentation</a></div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">4. Cartesia AI</div>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">2. VNPT SmartVoice</div>
+            <span class="the-sao" title="3.5/5 sao" aria-label="3.5 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-nua" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg></span>
+            <span class="huy-hieu khuyen-dung kiem-thu-trang-thai">Đã test OK</span>
+          </div>
+          <div class="the-mo-ta">Cấp <strong>30.000 ký tự miễn phí/tháng</strong> cho giọng chuẩn 3 miền Việt Nam.</div>
+          <div class="ghi-chu khung-han-muc-api">
+            <div><strong>Định mức hàng tháng:</strong> <code>30.000 ký tự</code></div>
+            <div><strong>Giới hạn phản hồi:</strong>
+              <div style="padding-left: 10px;">• <code>500 ký tự / lần</code></div>
+              <div style="padding-left: 10px;">• <code>~15–20 lượt / ngày</code></div>
+            </div>
+            <div><strong>Luồng đồng thời:</strong> 1 luồng</div>
+          </div>
+          <ol class="cac-buoc-danh-sach">
+            <li>Truy cập <a href="https://smartvoice.vnpt.vn/login" target="_blank" class="lien-ket-van-ban">VNPT SmartVoice</a> và đăng ký tài khoản miễn phí bằng email.</li>
+            <li>Hoàn tất biểu mẫu <strong>Cập nhật thông tin</strong> lần đầu đăng nhập, không cần đúng hết.</li>
+            <li>Truy cập <a href="https://smartvoice.vnpt.vn/console/token-management/text-to-speech" target="_blank" class="lien-ket-van-ban">Quản lý token</a>.</li>
+            <li>Copy cả <strong>Token id</strong>, <strong>Token key</strong> và <strong>Access token</strong>.</li>
+            <li>Mở cửa sổ nổi <strong>Đọc Truyện Cho STV</strong> &gt; <strong>Nguồn giọng đọc</strong> &gt; <strong>+ Thêm nguồn đọc mới</strong> &gt; chọn <strong>VNPT SmartVoice</strong>, dán <strong>Access token</strong>, <strong>Token id</strong> và <strong>Token key</strong> rồi nhấn <strong>Thêm</strong>.</li>
+          </ol>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://smartvoice.vnpt.vn/documents/api" target="_blank" class="lien-ket-van-ban">Tài liệu API chính thức VNPT SmartVoice</a></div>
+        </div>
+
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">3. Google Gemini TTS</div>
             <span class="the-sao" title="3/5 sao" aria-label="3 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg></span>
-            <span class="badge info">Chưa test key</span>
+            <span class="huy-hieu khuyen-dung kiem-thu-trang-thai">Đã test OK</span>
           </div>
-          <div class="card-desc">Tặng <strong>20.000 credits/tháng</strong> (~20.000 ký tự, ~27 phút audio), tốc độ phản hồi cực nhanh dưới 90ms với model <code>sonic-3.6</code> hỗ trợ mã ngôn ngữ tiếng Việt (<code>vi</code>).</div>
-          <ol class="steps-list">
-            <li>Đăng ký tài khoản miễn phí bằng email tại <a href="https://play.cartesia.ai/" target="_blank" class="link-text">Cartesia Playground</a> (không cần thẻ tín dụng).</li>
-            <li>Vào mục <strong>API Keys</strong> trên thanh menu, bấm tạo khóa mới và sao chép. Bạn có thể chọn thêm Voice ID trong mục <strong>Voices</strong> hoặc bỏ trống để tiện ích tự nạp danh sách giọng.</li>
-            <li>Chọn <strong>Cartesia AI</strong> trong <strong>+ Thêm Nguồn Đọc Mới</strong>, dán API Key và nhấn <strong>Thêm</strong>.</li>
+          <div class="the-mo-ta">Chất giọng biểu cảm, ngắt nghỉ tự nhiên theo ngữ cảnh truyện (model mặc định: <code>gemini-3.8-flash-lite-tts</code>). Miễn phí theo hạn mức Google AI Studio, nhưng bộ đếm RPM/RPD/TPM khá gắt và dễ chạm trần 429.</div>
+          <div class="ghi-chu khung-han-muc-api">
+            <div><strong>Định mức hàng tháng:</strong> Không giới hạn cứng (tính theo ngày)</div>
+            <div><strong>Giới hạn phản hồi tham khảo (thay đổi theo model/tài khoản):</strong>
+              <div style="padding-left: 10px;">• <code>~2–10 lượt / phút (RPM)</code></div>
+              <div style="padding-left: 10px;">• <code>~50–100 lượt / ngày (RPD)</code></div>
+              <div style="padding-left: 10px;">• <code>~10k–32k token / phút (TPM)</code></div>
+            </div>
+            <div><strong>Luồng đồng thời:</strong> Không giới hạn</div>
+          </div>
+          <ol class="cac-buoc-danh-sach">
+            <li>Truy cập <a href="https://aistudio.google.com/api-keys" target="_blank" class="lien-ket-van-ban">Google AI Studio</a> và đăng ký tài khoản miễn phí bằng Gmail.</li>
+            <li>Chấp nhận điều khoản sử dụng Google AI Studio nếu đây là lần đầu truy cập.</li>
+            <li>Bấm nút <strong>Create API key</strong> &gt; <strong>Create key</strong> &gt; <strong>Copy key</strong>.</li>
+            <li>Mở cửa sổ nổi <strong>Đọc Truyện Cho STV</strong> &gt; <strong>Nguồn giọng đọc</strong> &gt; <strong>+ Thêm nguồn đọc mới</strong> &gt; chọn <strong>Google Gemini TTS</strong>, dán API Key rồi nhấn <strong>Thêm</strong>.</li>
           </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://docs.cartesia.ai/api-reference/tts/bytes" target="_blank" class="link-text">Cartesia TTS API Documentation</a></div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://aistudio.google.com/docs/speech-generation" target="_blank" class="lien-ket-van-ban">Google Gemini Speech Generation Docs</a></div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">5. ElevenLabs</div>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">4. Zalo AI TTS</div>
             <span class="the-sao" title="3/5 sao" aria-label="3 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg></span>
-            <span class="badge info">Chưa test key</span>
+            <span class="huy-hieu khuyen-dung kiem-thu-trang-thai">Đã test OK</span>
           </div>
-          <div class="card-desc">Tặng <strong>10.000 ký tự/tháng</strong> (~10 phút audio), giọng đọc có độ truyền cảm và ngắt nhịp cao với model đa ngôn ngữ tốc độ nhanh <code>eleven_flash_v2_5</code>.</div>
-          <ol class="steps-list">
-            <li>Đăng ký tài khoản bằng email tại <a href="https://elevenlabs.io/" target="_blank" class="link-text">ElevenLabs</a> (không cần thẻ).</li>
-            <li>Nhấp vào ảnh hồ sơ ở góc màn hình &gt; chọn <strong>API Keys</strong> (hoặc mục Developers), tạo mới một API Key có quyền đọc Text-to-Speech và sao chép.</li>
-            <li>Chọn <strong>ElevenLabs</strong> trong <strong>+ Thêm Nguồn Đọc Mới</strong>, dán API Key (có thể nhập thêm Voice ID yêu thích hoặc bỏ trống dùng giọng mặc định) rồi nhấn <strong>Thêm</strong>.</li>
+          <div class="the-mo-ta">Sử dụng gói <strong>miễn phí</strong> mặc định của Zalo AI (không tự trừ tiền nếu không nạp ví ZBA hoặc tự mua gói trả phí; hết hạn mức miễn phí API chỉ báo lỗi), có đủ 6 giọng Nam/Nữ 2 miền Bắc - Nam.</div>
+          <div class="ghi-chu khung-han-muc-api">
+            <div><strong>Định mức hàng tháng:</strong> <code>~60.000 ký tự</code></div>
+            <div><strong>Giới hạn phản hồi:</strong>
+              <div style="padding-left: 10px;">• <code>2.000 ký tự / lần</code></div>
+              <div style="padding-left: 10px;">• <code>2.000 ký tự / ngày</code></div>
+            </div>
+            <div><strong>Luồng đồng thời:</strong> Không giới hạn</div>
+          </div>
+          <ol class="cac-buoc-danh-sach">
+            <li>Truy cập <a href="https://ai.zalo.solutions/" target="_blank" class="lien-ket-van-ban">Zalo AI Solutions</a> và đăng nhập bằng tài khoản Zalo.</li>
+            <li>Truy cập <a href="https://ai.zalo.solutions/account/manage-keys" target="_blank" class="lien-ket-van-ban">API Keys</a>.</li>
+            <li>Sao chép thẳng <code>default_apikey</code>.</li>
+            <li>Mở cửa sổ nổi <strong>Đọc Truyện Cho STV</strong> &gt; <strong>Nguồn giọng đọc</strong> &gt; <strong>+ Thêm nguồn đọc mới</strong> &gt; chọn <strong>Zalo AI TTS</strong>, dán API Key rồi nhấn <strong>Thêm</strong>.</li>
           </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://elevenlabs.io/docs/api-reference/text-to-speech/convert" target="_blank" class="link-text">ElevenLabs Text-to-Speech API Docs</a></div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://ai.zalo.solutions/docs/api/text-to-audio-converter" target="_blank" class="lien-ket-van-ban">Tài liệu chính thức Zalo AI TTS (Text to Audio Converter)</a></div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">6. Fish Audio</div>
-            <span class="the-sao" title="2.5/5 sao" aria-label="2.5 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-nua" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg></span>
-            <span class="badge info">Chưa test key</span>
-          </div>
-          <div class="card-desc">Hỗ trợ tạo giọng đọc qua model <code>s2.1-pro-free</code> với hạn mức Free tier có giới hạn; có thể ghép thêm giọng cộng đồng thông qua Reference ID.</div>
-          <ol class="steps-list">
-            <li>Đăng ký tài khoản miễn phí tại <a href="https://fish.audio/" target="_blank" class="link-text">Fish Audio</a>.</li>
-            <li>Mở mục quản lý <strong>API Keys</strong> trong tài khoản để tạo khóa mới (tùy chọn lấy <strong>Reference ID</strong> của giọng tiếng Việt ưng ý trên thư viện mẫu).</li>
-            <li>Chọn <strong>Fish Audio</strong> trong <strong>+ Thêm Nguồn Đọc Mới</strong>, dán API Key rồi nhấn <strong>Thêm</strong>.</li>
-          </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech" target="_blank" class="link-text">Fish Audio TTS API Docs</a></div>
-        </div>
-
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">7. Viettel AI TTS</div>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">5. Viettel AI TTS</div>
             <span class="the-sao" title="1.5/5 sao" aria-label="1.5 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-nua" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg></span>
-            <span class="badge info">Chưa test key</span>
+            <span class="huy-hieu khuyen-dung kiem-thu-trang-thai">Đã test OK</span>
           </div>
-          <div class="card-desc">Tặng <strong>50.000 ký tự một lần</strong> khi tạo tài khoản mới (giới hạn trải nghiệm ban đầu), hỗ trợ nhiều giọng đọc 3 miền khá rõ ràng.</div>
-          <ol class="steps-list">
-            <li>Đăng ký tài khoản tại <a href="https://viettelai.vn/" target="_blank" class="link-text">Viettel AI</a> bằng email hoặc số điện thoại Việt Nam (không cần thẻ).</li>
-            <li>Kích hoạt dịch vụ <strong>Text to Speech</strong> trên bảng điều khiển, sau đó truy cập <a href="https://viettelai.vn/dashboard/token" target="_blank" class="link-text">Quản lý Token Viettel AI</a> để sao chép <strong>Token</strong>.</li>
-            <li>Chọn <strong>Viettel AI TTS</strong> trong <strong>+ Thêm Nguồn Đọc Mới</strong>, dán Token và nhấn <strong>Thêm</strong>.</li>
+          <div class="the-mo-ta">Tặng <strong>50.000 ký tự một lần</strong> khi tạo tài khoản mới (trải nghiệm ổn định với nhiều giọng đọc 3 miền khá rõ ràng; chỉ bị hạn chế vì quỹ miễn phí cấp ít quá).</div>
+          <div class="ghi-chu khung-han-muc-api">
+            <div><strong>Tặng lần đầu:</strong> <code>50.000 ký tự</code></div>
+            <div><strong>Giới hạn phản hồi:</strong> Không giới hạn</div>
+            <div><strong>Luồng đồng thời:</strong> Không giới hạn</div>
+          </div>
+          <ol class="cac-buoc-danh-sach">
+            <li>Truy cập <a href="https://viettelai.vn/" target="_blank" class="lien-ket-van-ban">Viettel AI</a> và đăng ký tài khoản bằng email.</li>
+            <li>Truy cập <a href="https://viettelai.vn/dashboard/token" target="_blank" class="lien-ket-van-ban">API Keys</a> và chọn tạo dự án.</li>
+            <li>Sao chép <strong>API Key</strong> vừa tạo.</li>
+            <li>Mở cửa sổ nổi <strong>Đọc Truyện Cho STV</strong> &gt; <strong>Nguồn giọng đọc</strong> &gt; <strong>+ Thêm nguồn đọc mới</strong> &gt; chọn <strong>Viettel AI TTS</strong>, dán API Key rồi nhấn <strong>Thêm</strong>.</li>
           </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://viettelai.vn/tai-lieu" target="_blank" class="link-text">Tài liệu chính thức Viettel AI</a></div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://viettelai.vn/tai-lieu" target="_blank" class="lien-ket-van-ban">Tài liệu chính thức Viettel AI</a></div>
         </div>
 
         <!-- === Nhóm các nhà cung cấp cần thẻ Visa === -->
@@ -2168,153 +2292,169 @@
           <div class="mo-ta-nhom">Yêu cầu liên kết thẻ thanh toán quốc tế để kích hoạt tài khoản Cloud</div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">1. Microsoft Azure TTS</div>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">1. Microsoft Azure TTS</div>
             <span class="the-sao" title="5/5 sao" aria-label="5 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg></span>
-            <span class="badge warning">Cần thẻ VISA</span>
-            <span class="badge recommend">Đã test OK</span>
+            <span class="huy-hieu canh-bao">Cần thẻ VISA</span>
+            <span class="huy-hieu khuyen-dung kiem-thu-trang-thai">Đã test OK</span>
           </div>
-          <div class="card-desc">Giọng Azure (đặc biệt là giọng <i>Hoài My</i> và <i>Nam Minh</i>) cực kỳ mượt mà, ổn định. Microsoft tặng gói <strong>Free F0 lên tới 500.000 ký tự Neural/tháng</strong>. Bắt buộc có thẻ VISA/Mastercard để xác minh tài khoản chống spam.</div>
-          <ol class="steps-list">
-            <li>Truy cập <a href="https://portal.azure.com" target="_blank" class="link-text">Portal Azure</a> để đăng ký tài khoản (cần thẻ thanh toán để xác minh danh tính).</li>
-            <li>Gõ <strong>Speech Services</strong> vào thanh tìm kiếm trên cùng và bấm nút <strong>Create (Tạo mới)</strong> một tài nguyên.</li>
+          <div class="the-mo-ta">Giọng Azure (đặc biệt là giọng <i>Hoài My</i> và <i>Nam Minh</i>) cực kỳ mượt mà, ổn định. Microsoft tặng gói <strong>Free F0 lên tới 500.000 ký tự Neural/tháng</strong>. Bắt buộc có thẻ VISA/Mastercard để xác minh tài khoản chống spam.</div>
+          <div class="ghi-chu khung-han-muc-api">
+            <div><strong>Tặng lần đầu:</strong> <code>200 USD</code> tín dụng miễn phí (trong 30 ngày đầu khi đăng ký mới)</div>
+            <div><strong>Định mức sau đó:</strong> <code>500.000 ký tự Neural / tháng</code> (Gói Free F0)</div>
+            <div><strong>Giới hạn phản hồi:</strong>
+              <div style="padding-left: 10px;">• <code>20 lượt / phút</code></div>
+              <div style="padding-left: 10px;">• <code>500.000 ký tự / tháng</code></div>
+            </div>
+            <div><strong>Luồng đồng thời:</strong> Không giới hạn (trong ngưỡng 20 lượt / phút)</div>
+          </div>
+          <ol class="cac-buoc-danh-sach">
+            <li>Truy cập <a href="https://portal.azure.com" target="_blank" class="lien-ket-van-ban">Portal Azure</a> để đăng ký tài khoản (cần thẻ thanh toán để xác minh danh tính).</li>
+            <li>Gõ <strong>Speech Services</strong> vào thanh tìm kiếm trên cùng và bấm nút <strong>Create (tạo mới)</strong> một tài nguyên.</li>
             <li>Lưu ý các thông số cấu hình:
-              <div class="note">
+              <div class="ghi-chu">
                 <div style="margin-bottom: 8px;">- <strong>Region:</strong> Nên chọn <code>Southeast Asia</code> (Đông Nam Á) để tải nhanh.</div>
-                <div>- <strong>Pricing tier (Gói cước):</strong> Bắt buộc chọn <strong style="color: var(--success);">Free F0 (Miễn phí)</strong>. Chọn nhầm sang <span style="color: var(--danger);">Standard S0</span> sẽ bị tính phí ngay!</div>
+                <div>- <strong>Pricing tier (Gói cước):</strong> Bắt buộc chọn <strong style="color: var(--thanh-cong);">Free F0 (miễn phí)</strong>. Chọn nhầm sang <span style="color: var(--nguy-hiem);">Standard S0</span> sẽ bị tính phí ngay!</div>
               </div>
             </li>
             <li>Đợi khoảng 1-2 phút khởi tạo xong, bấm <strong>Go to resource</strong> &gt; chọn <strong>Keys and Endpoint</strong> ở menu bên trái.</li>
-            <li>Copy <strong>KEY 1</strong> và <strong>Location/Region</strong> (VD: <code>southeastasia</code>), chọn <strong>Microsoft Azure TTS</strong> trong <strong>+ Thêm Nguồn Đọc Mới</strong> để dán vào và bấm <strong>Thêm</strong>.</li>
+            <li>Copy <strong>KEY 1</strong> và <strong>Location/Region</strong> (VD: <code>southeastasia</code>), chọn <strong>Microsoft Azure TTS</strong> trong <strong>+ Thêm nguồn đọc mới</strong> để dán vào và bấm <strong>Thêm</strong>.</li>
           </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech" target="_blank" class="link-text">Microsoft Azure Speech REST Docs</a></div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech" target="_blank" class="lien-ket-van-ban">Microsoft Azure Speech REST Docs</a></div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">2. Google Cloud TTS</div>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">2. Google Cloud TTS</div>
             <span class="the-sao" title="3/5 sao" aria-label="3 sao"><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-day" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg><svg class="sao-bieu-tuong"><use href="#sao-rong" /></svg></span>
-            <span class="badge warning">Cần thẻ VISA · Có rủi ro mất tiền</span>
-            <span class="badge info">Chưa test key</span>
+            <span class="huy-hieu canh-bao">Cần thẻ VISA</span>
+            <span class="huy-hieu thong-tin kiem-thu-trang-thai">Chưa test</span>
           </div>
-          <div class="card-desc">Hỗ trợ nhiều giọng đọc (Wavenet/Standard/Neural2) với hạn mức Free tier hàng tháng là <strong>4.000.000 ký tự Standard/WaveNet</strong> hoặc <strong>1.000.000 ký tự Neural2</strong>. <strong style="color: var(--danger);">Cảnh báo rủi ro mất tiền:</strong> Bạn bắt buộc phải bật Billing Account; nếu dùng vượt quá hạn mức miễn phí hàng tháng, Google sẽ tự động trừ tiền qua thẻ đã liên kết.</div>
-          <ol class="steps-list">
-            <li>Truy cập <a href="https://console.cloud.google.com/" target="_blank" class="link-text">Google Cloud Console</a> và thiết lập Billing Account bằng thẻ thanh toán quốc tế (nên đặt thêm Budget Alert cảnh báo chi tiêu).</li>
+          <div class="the-mo-ta">Hỗ trợ nhiều giọng đọc (Wavenet/Standard/Neural2). <strong style="color: var(--nguy-hiem);">Cảnh báo rủi ro mất tiền:</strong> Bạn bắt buộc phải bật Billing Account; nếu dùng vượt quá hạn mức miễn phí hàng tháng, Google sẽ tự động trừ tiền qua thẻ đã liên kết.</div>
+          <div class="ghi-chu khung-han-muc-api">
+            <div><strong>Tặng lần đầu:</strong> <code>300 USD</code> tín dụng miễn phí (trong 90 ngày đầu cho tài khoản mới)</div>
+            <div><strong>Định mức sau đó:</strong> <code>4.000.000 ký tự Standard, WaveNet / tháng</code> hoặc <code>1.000.000 ký tự Neural2 / tháng</code></div>
+            <div><strong>Giới hạn phản hồi:</strong> <code>1.000 lượt / phút</code></div>
+            <div><strong>Luồng đồng thời:</strong> Không giới hạn</div>
+          </div>
+          <ol class="cac-buoc-danh-sach">
+            <li>Truy cập <a href="https://console.cloud.google.com/" target="_blank" class="lien-ket-van-ban">Google Cloud Console</a> và thiết lập Billing Account bằng thẻ thanh toán quốc tế (nên đặt thêm Budget Alert cảnh báo chi tiêu).</li>
             <li>Bấm chọn <strong>Select a project</strong> ở thanh trên cùng và tạo một dự án mới (VD: <code>Doc-Truyen-STV</code>).</li>
-            <li>Tìm dịch vụ <strong>Cloud Text-to-Speech API</strong> trên thanh tìm kiếm và bấm <strong>Enable (Bật)</strong>.</li>
+            <li>Tìm dịch vụ <strong>Cloud Text-to-Speech API</strong> trên thanh tìm kiếm và bấm <strong>Enable (bật)</strong>.</li>
             <li>Vào menu <strong>APIs &amp; Services &gt; Credentials</strong> &gt; <strong>Create Credentials &gt; API key</strong> để tạo khóa (nên giới hạn khóa chỉ dùng cho API Text-to-Speech).</li>
-            <li>Sao chép API Key, chọn <strong>Google Cloud TTS</strong> trong <strong>+ Thêm Nguồn Đọc Mới</strong> để dán vào và bấm <strong>Thêm</strong>.</li>
+            <li>Sao chép API Key, chọn <strong>Google Cloud TTS</strong> trong <strong>+ Thêm nguồn đọc mới</strong> để dán vào và bấm <strong>Thêm</strong>.</li>
           </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://docs.cloud.google.com/text-to-speech/docs" target="_blank" class="link-text">Google Cloud Text-to-Speech Documentation</a></div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://docs.cloud.google.com/text-to-speech/docs" target="_blank" class="lien-ket-van-ban">Google Cloud Text-to-Speech Documentation</a></div>
         </div>
 
         <!-- === Nhóm cài đặt cá nhân hóa === -->
         <div class="nhom-huong-dan">
-          <div class="tieu-de-nhom">Nhóm 3: Cài đặt cá nhân (Cá nhân hóa)</div>
-          <div class="mo-ta-nhom">Dành cho máy chủ chạy cục bộ (Self-host) hoặc endpoint API tùy biến riêng</div>
+          <div class="tieu-de-nhom">Nhóm 3: Cài đặt cá nhân (cá nhân hóa)</div>
+          <div class="mo-ta-nhom">Dành cho máy chủ chạy cục bộ hoặc endpoint API tùy biến riêng</div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">1. VieNeu-TTS (Chạy cục bộ trên máy cá nhân)</div>
-            <span class="badge recommend">Cá nhân hóa · Miễn phí vô hạn</span>
-            <span class="badge info">Chưa test máy chủ</span>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">1. VieNeu-TTS</div>
+            <span class="huy-hieu khuyen-dung">Máy chủ cá nhân hóa</span>
+            <span class="huy-hieu thong-tin">Không giới hạn</span>
+            <span class="huy-hieu thong-tin kiem-thu-trang-thai">Chưa test</span>
           </div>
-          <div class="card-desc">Mô hình tổng hợp tiếng Việt mã nguồn mở chạy hoàn toàn offline trên máy tính cá nhân của bạn (không phụ thuộc Internet, không giới hạn ký tự), giao tiếp qua máy chủ cục bộ chuẩn OpenAI Speech (<code>/v1/audio/speech</code>, model mặc định <code>vieneu-v3-turbo</code>).</div>
-          <ol class="steps-list">
+          <div class="the-mo-ta">Mô hình tổng hợp tiếng Việt mã nguồn mở chạy hoàn toàn offline trên máy tính cá nhân của bạn (không phụ thuộc Internet, không giới hạn ký tự), giao tiếp qua máy chủ cục bộ chuẩn OpenAI Speech (<code>/v1/audio/speech</code>, model mặc định <code>vieneu-v3-turbo</code>).</div>
+          <ol class="cac-buoc-danh-sach">
             <li>Tải mã nguồn VieNeu-TTS về máy cá nhân theo hướng dẫn cài đặt bằng Python / <code>uv</code> hoặc Docker từ trang GitHub chính thức.</li>
             <li>Khởi chạy máy chủ OpenAI Speech cục bộ (VD: <code>uv run python -m apps.openai_speech</code>) để mở cổng mặc định tại <code>http://127.0.0.1:8000</code> (hoặc <code>http://localhost:8000</code>).</li>
-            <li>Mở cửa sổ nổi &gt; <strong>+ Thêm Nguồn Đọc Mới</strong> &gt; chọn <strong>VieNeu-TTS (Cục bộ)</strong>, nhập địa chỉ máy chủ đang chạy rồi bấm <strong>Thêm</strong>.</li>
+            <li>Mở cửa sổ nổi <strong>Đọc Truyện Cho STV</strong> &gt; <strong>Nguồn giọng đọc</strong> &gt; <strong>+ Thêm nguồn đọc mới</strong> &gt; chọn <strong>VieNeu-TTS</strong>, nhập địa chỉ máy chủ cục bộ (HTTPS hoặc HTTP loopback) rồi bấm <strong>Thêm</strong>.</li>
           </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://github.com/pnnbao97/VieNeu-TTS" target="_blank" class="link-text">GitHub VieNeu-TTS Chính Thức</a></div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://github.com/pnnbao97/VieNeu-TTS" target="_blank" class="lien-ket-van-ban">GitHub VieNeu-TTS chính thức</a></div>
         </div>
 
-        <div class="card">
-          <div class="card-header">
-            <div class="card-title">2. Nguồn đọc khác (Khác · Tùy chỉnh API)</div>
-            <span class="badge ca-nhan-hoa">Cá nhân hóa · Nâng cao</span>
-            <span class="badge info">Chưa test API</span>
+        <div class="the">
+          <div class="the-dau-trang">
+            <div class="the-tieu-de">2. Nguồn đọc khác</div>
+            <span class="huy-hieu ca-nhan-hoa">Tùy chỉnh API</span>
+            <span class="huy-hieu thong-tin">Nâng cao</span>
+            <span class="huy-hieu thong-tin kiem-thu-trang-thai">Chưa test</span>
           </div>
-          <div class="card-desc">Dành cho người dùng am hiểu kỹ thuật muốn tự kết nối với các dịch vụ REST API hoặc máy chủ trung gian tự xây dựng bằng cách tự định nghĩa đường dẫn, tiêu đề và khuôn mẫu JSON.</div>
-          <ol class="steps-list">
-            <li>Nhập <strong>Đường dẫn (API URL)</strong> của nguồn đọc và chọn phương thức <strong>POST</strong> hoặc <strong>GET</strong>.</li>
+          <div class="the-mo-ta">Dành cho người dùng am hiểu kỹ thuật muốn tự kết nối với các dịch vụ REST API hoặc máy chủ trung gian tự xây dựng bằng cách tự định nghĩa đường dẫn, tiêu đề và khuôn mẫu JSON.</div>
+          <ol class="cac-buoc-danh-sach">
+            <li>Nhập <strong>đường dẫn (API URL)</strong> của nguồn đọc và chọn phương thức <strong>POST</strong> hoặc <strong>GET</strong>.</li>
             <li>Tại <strong>Headers JSON</strong>, nhập đối tượng JSON chứa khóa xác thực hoặc kiểu dữ liệu theo tài liệu của máy chủ đích.
-              <div class="note"><strong>Ví dụ:</strong><br><code>{"Authorization": "Bearer mã_bí_mật_của_bạn"}</code></div>
+              <div class="ghi-chu"><strong>Ví dụ:</strong><br><code>{"Authorization": "Bearer mã_bí_mật_của_bạn"}</code></div>
             </li>
             <li>Tại <strong>Body Template</strong>, chèn biến <code>{{van_ban}}</code> vào đúng vị trí chứa đoạn truyện cần đọc.
-              <div class="note"><strong>Ví dụ:</strong><br><code>{"text": "{{van_ban}}", "voice": "mặc_định"}</code></div>
+              <div class="ghi-chu"><strong>Ví dụ:</strong><br><code>{"text": "{{van_ban}}", "voice": "mặc_định"}</code></div>
             </li>
             <li>Tại <strong>Audio Path</strong>, điền đường dẫn thuộc tính tới URL/Base64 âm thanh nếu API trả về JSON (VD: <code>data.audioUrl</code>), hoặc <strong>bỏ trống</strong> nếu API trả trực tiếp tệp âm thanh (Audio Blob).</li>
           </ol>
-          <div class="note">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://github.com/SpaceheroVN/DocTruyenSangTacViet" target="_blank" class="link-text">Kho mã nguồn Đọc Truyện Cho Sáng Tác Việt</a></div>
+          <div class="ghi-chu">Hoặc truy cập vào tài liệu chính thức này để xem chi tiết: <a href="https://github.com/SpaceheroVN/DocTruyenSangTacViet" target="_blank" class="lien-ket-van-ban">Kho mã nguồn Đọc Truyện Cho Sáng Tác Việt</a></div>
         </div>
       </section>
 
-      <section id="tab-info" class="content-section">
-        <h2 class="page-title">Thông tin</h2>
-        <div class="page-desc">Giới thiệu dự án mã nguồn mở và liên kết hỗ trợ.</div>
+      <section id="tab-thong-tin" class="noi-dung-phan">
+        <h2 class="trang-tieu-de">Thông tin</h2>
+        <div class="trang-mo-ta">Giới thiệu dự án mã nguồn mở và liên kết hỗ trợ.</div>
 
-        <div class="card">
-          <div class="info-grid">
-            <div class="info-row">
+        <div class="the">
+          <div class="thong-tin-luoi">
+            <div class="thong-tin-hang">
               <strong>Tên tiện ích</strong>
-              <span>Đọc Truyện Cho Sáng Tác Việt (Doc Truyen STV)</span>
+              <span>Đọc Truyện Cho STV (Doc Truyen STV)</span>
             </div>
-            <div class="info-row">
+            <div class="thong-tin-hang">
               <strong>Mô tả</strong>
-              <span>Tự động đọc truyện trên Sáng Tác Việt. Hỗ trợ Web Speech, FPT.AI, Azure, Google Cloud TTS.
-                (Unofficial)</span>
+              <span>Tự động đọc truyện trên Sáng Tác Việt. Hỗ trợ Web Speech API, Cartesia AI, VNPT SmartVoice, Google Gemini TTS, Zalo AI TTS, Viettel AI TTS, Microsoft Azure TTS, Google Cloud TTS, VieNeu-TTS và API tùy chỉnh. (Unofficial)</span>
             </div>
-            <div class="info-row">
+            <div class="thong-tin-hang">
               <strong>Tác giả</strong>
               <span>SpaceheroVN</span>
             </div>
-            <div class="info-row">
+            <div class="thong-tin-hang">
               <strong>Giấy phép</strong>
               <span>MIT License</span>
             </div>
-            <div class="info-row">
+            <div class="thong-tin-hang">
               <strong>Mục đích tạo ra</strong>
               <span>"<strong>Lười</strong> tự đọc quá nên làm cái này chơi vậy á."</span>
             </div>
           </div>
 
-          <div class="support-block">
-            <div class="support-item sp-rate-item">
-              <div class="sp-icon-box">
+          <div class="ho-tro-khoi">
+            <div class="ho-tro-muc ho-tro-danh-gia-muc">
+              <div class="ho-tro-icon-hop">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path
                     d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
                 </svg>
               </div>
-              <div class="sp-text-group">
-                <div class="sp-title">Hãy đánh giá</div>
-                <div class="sp-desc">
-                  Tiện ích giúp trải nghiệm tốt hơn? Xin hãy dành chút thời gian <a href="https://microsoftedge.microsoft.com/addons/detail/mabgcghglcjheefkkicmkpmlhaooiiae" target="_blank" class="link-rate">đánh giá 5 sao trên cửa hàng</a> nhé!
+              <div class="ho-tro-van-ban-nhom">
+                <div class="ho-tro-tieu-de">Hãy đánh giá</div>
+                <div class="ho-tro-mo-ta">
+                  Tiện ích giúp trải nghiệm tốt hơn? Xin hãy dành chút thời gian <a href="https://microsoftedge.microsoft.com/addons/detail/mabgcghglcjheefkkicmkpmlhaooiiae" target="_blank" class="lien-ket-ti-le">đánh giá 5 sao trên cửa hàng</a> nhé!
                 </div>
               </div>
             </div>
 
-            <div class="support-item sp-mail-item">
-              <div class="sp-icon-box">
+            <div class="ho-tro-muc ho-tro-thu-muc">
+              <div class="ho-tro-icon-hop">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
                   <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
                 </svg>
               </div>
-              <div class="sp-text-group">
-                <div class="sp-title">Báo lỗi / góp ý</div>
-                <div class="sp-desc">
-                  Gặp lỗi phát sinh hay có tính năng mới muốn thêm? Đừng ngại <a href="https://forms.gle/rcrew33xXDU144j79" target="_blank" class="link-mail">gửi phản hồi cho mình</a>.
+              <div class="ho-tro-van-ban-nhom">
+                <div class="ho-tro-tieu-de">Báo lỗi / góp ý</div>
+                <div class="ho-tro-mo-ta">
+                  Gặp lỗi phát sinh hay có tính năng mới muốn thêm? Đừng ngại <a href="https://forms.gle/rcrew33xXDU144j79" target="_blank" class="lien-ket-thu">gửi phản hồi cho mình</a>.
                 </div>
               </div>
             </div>
 
-            <div class="support-item sp-donate-item">
-              <div class="sp-icon-box">
+            <div class="ho-tro-muc ho-tro-ung-ho-muc">
+              <div class="ho-tro-icon-hop">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M10 2v2" />
@@ -2323,10 +2463,10 @@
                   <path d="M6 2v2" />
                 </svg>
               </div>
-              <div class="sp-text-group">
-                <div class="sp-title">Đóng góp (Donate)</div>
-                <div class="sp-desc">
-                  Sự ủng hộ của bạn là động lực rất lớn. Nếu bạn thích, hãy <a href="https://biolink.com.vn/autostv" target="_blank" class="link-donate">mời mình một ly cafe</a> nhé.
+              <div class="ho-tro-van-ban-nhom">
+                <div class="ho-tro-tieu-de">Đóng góp (Donate)</div>
+                <div class="ho-tro-mo-ta">
+                  Sự ủng hộ của bạn là động lực rất lớn. Nếu bạn thích, hãy <a href="https://biolink.com.vn/autostv" target="_blank" class="lien-ket-ung-ho">mời mình một ly cafe</a> nhé.
                 </div>
               </div>
             </div>
@@ -2338,8 +2478,8 @@
   </main>
 
   <!-- Lớp phủ xem trước v0.4.2 -->
-  <div id="cai_dat-preview-overlay" class="cai_dat-preview-overlay">
-    <button type="button" id="btn-unlock-preview" class="btn-unlock-preview" title="Bấm để xem trước giao diện v0.4.2">
+  <div id="cai-dat-xem-truoc-lop-phu" class="cai-dat-xem-truoc-lop-phu">
+    <button type="button" id="nut-mo-khoa-xem-truoc" class="nut-mo-khoa-xem-truoc" title="Bấm để xem trước giao diện v0.4.2">
       <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
         <circle cx="12" cy="12" r="3"></circle>

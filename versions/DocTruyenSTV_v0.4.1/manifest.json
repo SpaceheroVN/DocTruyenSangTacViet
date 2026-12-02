@@ -1,10 +1,12 @@
-﻿{
+{
   "manifest_version": 3,
   "name": "Đọc Truyện Cho STV",
   "version": "0.4.1",
-  "description": "Tự động đọc truyện trên Sáng Tác Việt. Hỗ trợ Web Speech, FPT.AI, Azure, Google Cloud TTS. (Unofficial)",
+  "description": "Tự động đọc truyện trên Sáng Tác Việt. Hỗ trợ Web Speech và nhiều nguồn TTS khác.",
   "permissions": [
     "activeTab",
+    "declarativeNetRequestWithHostAccess",
+    "downloads",
     "scripting",
     "storage",
     "tabs"
@@ -12,9 +14,10 @@
   "host_permissions": [
     "https://sangtacviet.com/*",
     "https://www.sangtacviet.com/*",
-    "https://*.fpt.ai/*",
     "https://*.tts.speech.microsoft.com/*",
     "https://texttospeech.googleapis.com/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*",
     "https://*/*"
   ],
   "content_security_policy": {
@@ -47,6 +50,7 @@
         "https://www.sangtacviet.com/*"
       ],
       "js": [
+        "caidat/chu_de_giao_dien.js",
         "noidung/cau_hinh.js",
         "noidung/xu_ly.js",
         "noidung/giao_dien.js"

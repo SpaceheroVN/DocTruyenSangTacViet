@@ -25,7 +25,7 @@ Chào bạn! Đây là kênh thông báo chính thức của tiện ích **Đọ
 - **Trải nghiệm thoải mái hơn:** Khôi phục chuột phải và bôi đen sao chép; tự nhắc cài công cụ kích hoạt giọng Việt nếu thiếu; thông báo nổi rõ ràng kèm biểu tượng.
 
 ## Tối ưu mã nguồn
-- **Sửa lỗi người dùng báo cáo:** Khắc phục lỗi chỉnh khoảng nghỉ xuống dòng bị hồi về `1200ms` và lỗi không đổi được giọng đọc khác. Và lỗi không thay đổi được giọng đọc.
+- **Sửa lỗi người dùng báo cáo:** Khắc phục lỗi chỉnh khoảng nghỉ xuống dòng bị hồi về `1200ms` và lỗi không đổi được giọng đọc khác.
 - **Nâng cấp an toàn từ `0.4.0` lên `0.4.1`:** Tự chuyển đổi dữ liệu và tương thích tệp sao lưu cũ không mất tiến độ; nén dữ liệu đồng bộ tránh đầy hạn mức.
 - **Sửa lỗi giọng trình duyệt trên Edge:** Ưu tiên giọng tiếng Việt tự nhiên và khắc phục tình trạng ngắt tiếng khi đọc đoạn dài.
 - **Khóa phát đa tab & giữ vị trí đọc:** Tránh nhiều tab đọc chồng tiếng cùng lúc; giữ nguyên đoạn đang nghe khi đổi giọng hoặc nguồn đọc.
